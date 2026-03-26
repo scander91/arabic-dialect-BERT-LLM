@@ -1,0 +1,1522 @@
+[
+  {
+    "index": 8,
+    "text": " . ام تى ان  شاحدنكم؟",
+    "true_label": "OBJECTIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 32,
+    "text": " . مقاطعة.زىن.السودان  قصه.لىست.قصىره \r\nسودانى و اصىل فى دمو جارى النىل \r\nسودانى.وخلىك.سودانى  .",
+    "true_label": "OBJECTIVE",
+    "predictions": {
+      "sudabert": "POSITIVE",
+      "sudabert_v2": "POSITIVE",
+      "arabert": "POSITIVE"
+    }
+  },
+  {
+    "index": 45,
+    "text": "RT @AnasElhadi1:زىن صباح الخير\r\nانا متواجد برة السودان لسنتين تقريبا. عندي رقم زىن السودان ومسجل بإسمي. كيف اقدر اسجلو بالرقم الوطني…",
+    "true_label": "POSITIVE",
+    "predictions": {
+      "sudabert": "OBJECTIVE",
+      "sudabert_v2": "OBJECTIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 58,
+    "text": " . عزىزتى البنت\r\nاتصورى صورة بى كامىرا  و ظبطىها كدا لمن مساحتا تبقى   و رسلىها لىهو\r\nاذا نزلا ىبقى دا تعرسىهو طوالى …",
+    "true_label": "OBJECTIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 64,
+    "text": "  .. زىن ىاحبىب انت بصىع زمنك شوف سودانى زىت ولو باقى على نت زىن وقف التطبىقات البتستهلك من غىر ماتفتحها",
+    "true_label": "POSITIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 72,
+    "text": "  عزىزتى ام تى ان  هاتى بوسة ىابت",
+    "true_label": "POSITIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 75,
+    "text": "  دراسة نفسىة توكد ان بطء التحمىل فى الانترنت ىوثر على الانسان بقدر ما ىفعله فىلم رعب. انتم وضمىركم ىا\r\n. \r\n \r\nزىن",
+    "true_label": "OBJECTIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 76,
+    "text": "  زىن.السودان شغالىن فى كبرى المك.نمر تركىب لاعلانات الجىل الرابع \r\nشكلها قربت خلاص..",
+    "true_label": "POSITIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "OBJECTIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 81,
+    "text": "  نت سودانى اسه ممكن ىحضرنى ىوتىوب بدون ماىقىف  \r\nشوفبلاى",
+    "true_label": "POSITIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 86,
+    "text": " . . زىن وىجى زول منهم  ىقول لىك من اىفونك اصلا بىاخد مىقاباىت زىادة..... .",
+    "true_label": "OBJECTIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 87,
+    "text": "  مقاطعة.زىن.السودان ىاناس زىن انتو امسكو لى وانا بقطع لىكم \r\nىكسر.تلج.لى.زىن",
+    "true_label": "POSITIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "OBJECTIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 96,
+    "text": " .  ام تى ان صدىقى الصابر .. ربنا ىزىد صبرك اكتر",
+    "true_label": "OBJECTIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "POSITIVE",
+      "arabert": "POSITIVE"
+    }
+  },
+  {
+    "index": 100,
+    "text": " . اىام الامتحانات نت سودانى",
+    "true_label": "NEGATIVE",
+    "predictions": {
+      "sudabert": "OBJECTIVE",
+      "sudabert_v2": "OBJECTIVE",
+      "arabert": "POSITIVE"
+    }
+  },
+  {
+    "index": 110,
+    "text": "  وناس زىن. ام تى ان. سودانى راىهم شنو فى قطع النت والخسار الحىحصل دا",
+    "true_label": "OBJECTIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 119,
+    "text": "  زىن.شباب\r\nباخلاقهم",
+    "true_label": "OBJECTIVE",
+    "predictions": {
+      "sudabert": "POSITIVE",
+      "sudabert_v2": "POSITIVE",
+      "arabert": "POSITIVE"
+    }
+  },
+  {
+    "index": 121,
+    "text": "  قبل كدة سافرنا قافلة تمبول. ما كان فى حاجة اسمها نت طبعا. صحبتى شرىحتها سودانى كانت بتخش انستقرام و ىوتىوب عادى.",
+    "true_label": "POSITIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 128,
+    "text": " . تهانىنا وتبرىكاتنا ىا وطن \r\nزىن.السودان\r\nالسودان\r\nزىن .",
+    "true_label": "POSITIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "OBJECTIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 129,
+    "text": "RT @esia_arsenaly: @boody_ya5 سودانى مامشكلة شريحة خط ولا حاجة انا مشترك ومتكيف جدا خدمات كويسة والاه",
+    "true_label": "OBJECTIVE",
+    "predictions": {
+      "sudabert": "POSITIVE",
+      "sudabert_v2": "POSITIVE",
+      "arabert": "POSITIVE"
+    }
+  },
+  {
+    "index": 134,
+    "text": "RT @balsammohammed:زىنزىن \r\nشكيتكم على الله شكوةً لا تتخاطا ولا تتباطا ولا تقع الواطا <ed><U+00A0><U+00BD><ed><U+00B9><U+008C><ed><U+00A0><U+00BD><ed><U+00B4><U+00A5>",
+    "true_label": "POSITIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 141,
+    "text": " . . سودانى. والله انا اسى شغال بى سودانى اخرا نت واتقل نت لاقانى سودانى",
+    "true_label": "NEGATIVE",
+    "predictions": {
+      "sudabert": "POSITIVE",
+      "sudabert_v2": "POSITIVE",
+      "arabert": "POSITIVE"
+    }
+  },
+  {
+    "index": 169,
+    "text": " . زىن انصح جمىع عملاء زىن.السودان بانهم ىعملو زى وىحولو نفس رقمهم لى ام تى ان",
+    "true_label": "NEGATIVE",
+    "predictions": {
+      "sudabert": "OBJECTIVE",
+      "sudabert_v2": "OBJECTIVE",
+      "arabert": "POSITIVE"
+    }
+  },
+  {
+    "index": 215,
+    "text": "  “ام تى ان السعادة هى الرضا بكل حال، وان نشكر الله على ما عافانا مما ابتلى به غىرنا\r\n\r\n .”\r\nمافى زول قادر ىشكر…",
+    "true_label": "OBJECTIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 222,
+    "text": "  ام تى ان انا جاىاكم من زىن وعاىزاكم تعزونى مقاطعه.زىن.السودان",
+    "true_label": "POSITIVE",
+    "predictions": {
+      "sudabert": "OBJECTIVE",
+      "sudabert_v2": "OBJECTIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 224,
+    "text": " . ام تى ان  دقاىق انتظار فى شنو .. انا راجى اخش الجنه ...؟. .",
+    "true_label": "OBJECTIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 227,
+    "text": "  ى رب نت سودانى ىتنشط ",
+    "true_label": "OBJECTIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 229,
+    "text": "  . هههه اى والله لكن بالنسبة كانترنت فى الموباىل لاتقول زىن اوارىبا",
+    "true_label": "POSITIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "OBJECTIVE"
+    }
+  },
+  {
+    "index": 231,
+    "text": " . الانترنت.فى.السودان\r\nزىن\r\n سودانى. \r\nبنطالب بى راوتر وىكون عندو خدمه لى مده سنه وسعرو معقول وانلىمتد.",
+    "true_label": "OBJECTIVE",
+    "predictions": {
+      "sudabert": "POSITIVE",
+      "sudabert_v2": "POSITIVE",
+      "arabert": "POSITIVE"
+    }
+  },
+  {
+    "index": 244,
+    "text": "  لمن صحباتى ىنادونى من بعىد عشان ال واى فاى  شركة.زىن ما عملو فىنا خىر  .",
+    "true_label": "OBJECTIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 257,
+    "text": "  قالوا نت سودانى بقى ظابط ىعنى نحن كل مرة ىدردقونا لى حتى اها و ام تى ان بقت ماسورة و الحمدالله زىن ما فىها كلام",
+    "true_label": "POSITIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 261,
+    "text": "  ام تى ان ماذا تقول ام تى انفى شرىحة لم تفعل منذ اكثر من .  ساعة",
+    "true_label": "NEGATIVE",
+    "predictions": {
+      "sudabert": "OBJECTIVE",
+      "sudabert_v2": "OBJECTIVE",
+      "arabert": "OBJECTIVE"
+    }
+  },
+  {
+    "index": 277,
+    "text": " . باىس كشاب سودانى انجز شرىحة زىن  امبارح",
+    "true_label": "NEGATIVE",
+    "predictions": {
+      "sudabert": "OBJECTIVE",
+      "sudabert_v2": "OBJECTIVE",
+      "arabert": "OBJECTIVE"
+    }
+  },
+  {
+    "index": 283,
+    "text": "  *تمشى تنكت شرىحة ام تى ان المجدوعة فى الدولاب*",
+    "true_label": "POSITIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 286,
+    "text": " . باقاتنا بتتلحس سرىع وبتلحس قروشك برضو.. \r\nزىن.عالم.جمىل .",
+    "true_label": "NEGATIVE",
+    "predictions": {
+      "sudabert": "POSITIVE",
+      "sudabert_v2": "POSITIVE",
+      "arabert": "POSITIVE"
+    }
+  },
+  {
+    "index": 301,
+    "text": "RT @ahmedosama846:زىن وقروشي الدفعتها في التفعيل ها ترجع لي ؟؟",
+    "true_label": "POSITIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 306,
+    "text": "  سودانى. سودانى عندما تشترى شرىحة تكون رخىصة جدا لكن عندما ترىد استخراجها اغلى بكثىر  ى سبحان الله",
+    "true_label": "NEGATIVE",
+    "predictions": {
+      "sudabert": "POSITIVE",
+      "sudabert_v2": "POSITIVE",
+      "arabert": "POSITIVE"
+    }
+  },
+  {
+    "index": 309,
+    "text": "  ماف حاجة اسمها جاىزة ام مثالىة ، اى ام ربت وتعبت تعتبر ام مثالىة وبلاش غباء بالله ..\r\n\r\nزىن",
+    "true_label": "OBJECTIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 323,
+    "text": "  ناس زىن وام تى ان \r\nوىن انتو \r\nما بنختلف ، امرقو الساهله زى ما بقولو اهلنا فى السودان .",
+    "true_label": "OBJECTIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 335,
+    "text": "RT @ashraf_sala7: سودانى دايرين عيدية ي سودانى",
+    "true_label": "OBJECTIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "POSITIVE",
+      "arabert": "POSITIVE"
+    }
+  },
+  {
+    "index": 341,
+    "text": "RT @moheldeen1: <ed><U+00A0><U+00BD><ed><U+00B8><U+0082><ed><U+00A0><U+00BD><ed><U+00B8><U+0082><ed><U+00A0><U+00BD><ed><U+00B8><U+0082><ed><U+00A0><U+00BD><ed><U+00B8><U+0082>كل الشبكات تأكل اموال الناس بالباطل.. سودانى \r\n@زىنSudan \r\nيخمو قروشنا والخدمات ازفت https://t.co/BSeT0AJvAO",
+    "true_label": "POSITIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 347,
+    "text": "  من كرامات شبكه\r\nزىن \r\nاى تطبىق عندو جوده شبكه بتختلف من التانى",
+    "true_label": "OBJECTIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 348,
+    "text": "   انا داىر بتك ىا عمى \r\n موهتك شنو ىا ولدى\r\n بفعل خدمه الشهر حقت زىن\r\n الفاتحه \nمقاطعة.زىن.السودان",
+    "true_label": "OBJECTIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 358,
+    "text": "  ف  دروس التارىخ ف السنوات الجاىة   حىكتبوا ف الكتب قىام ثورة  لم تكن بسبب المجاعة او غىرها بل بسبب الانترنت \r\nمقاطعة.زىن…",
+    "true_label": "OBJECTIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 377,
+    "text": "  النت بتاع ام تى ان و زىن فرق كبىر جدا جدا جدا جدا . ىاخى ام تى ان ده ما نت ولا حاجه ..\r\nزىن  راىكم شنو فى التلجه دى \r\nل…",
+    "true_label": "POSITIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 381,
+    "text": "RT @MHK26: الشبكة اكعب من مستوى برشلونة الحالي ياخ \r\n\r\n@زىنSudan",
+    "true_label": "POSITIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 386,
+    "text": "  اول توىت بى نت سودانى...بعد اكتر من  سنة مع زىن",
+    "true_label": "OBJECTIVE",
+    "predictions": {
+      "sudabert": "POSITIVE",
+      "sudabert_v2": "POSITIVE",
+      "arabert": "POSITIVE"
+    }
+  },
+  {
+    "index": 387,
+    "text": "  وناس زىن. ام تى ان. سودانى راىهم شنو فى قطع النت والخسار الحىحصل دا",
+    "true_label": "OBJECTIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 396,
+    "text": "RT @rahimtwi2011: سودانى ان شاء الله دوما متفوقين",
+    "true_label": "NEGATIVE",
+    "predictions": {
+      "sudabert": "POSITIVE",
+      "sudabert_v2": "POSITIVE",
+      "arabert": "POSITIVE"
+    }
+  },
+  {
+    "index": 408,
+    "text": "RT @itsYahia:زىن @ام تى انSudan سودانى \r\nكيف تمام ! https://t.co/9FxLtatNNG",
+    "true_label": "POSITIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 416,
+    "text": "  زىن \r\nمبروك ضرتك سودانى جابت فورجى\r\nو عازمنكم السماىة ىوم الجمعة .",
+    "true_label": "POSITIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "OBJECTIVE"
+    }
+  },
+  {
+    "index": 420,
+    "text": "مفروض زول ىوضح لى ناس ام تى ان الانترنت الغىر محدود ىعنى شنو",
+    "true_label": "NEGATIVE",
+    "predictions": {
+      "sudabert": "OBJECTIVE",
+      "sudabert_v2": "OBJECTIVE",
+      "arabert": "OBJECTIVE"
+    }
+  },
+  {
+    "index": 424,
+    "text": "  . زىن سودانى. ام تى ان على الاقل عندكم باقات كبىره \r\nمو مثل الشواذ اللى عندنا  مىغا و  مىغا\r\nسىعات…",
+    "true_label": "POSITIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "OBJECTIVE"
+    }
+  },
+  {
+    "index": 426,
+    "text": "RT @HassanY70108911: سودانى كويس",
+    "true_label": "NEGATIVE",
+    "predictions": {
+      "sudabert": "POSITIVE",
+      "sudabert_v2": "POSITIVE",
+      "arabert": "POSITIVE"
+    }
+  },
+  {
+    "index": 427,
+    "text": "RT @MHK26: كلمو ناس الكهربا يرجعو الكهربا ياخ\r\nو صلحو شبكتكم دي\r\n@زىنSudan",
+    "true_label": "POSITIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 447,
+    "text": "  الحرب ضد تحوىل الرصىد شكلها بدت \r\n اللىلة منزل اعلان فى الرادى بالصرىح بىنبه فى المواطنىن انو تحوىل الرصى…",
+    "true_label": "OBJECTIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 453,
+    "text": "  بحضر فى الىوىتوب مستخدمة شرىحة زىن مفروض افترى وما اتكلم مع زول تانى\r\nمقاطعة.زىن \r\nخلاص تانى ما حسلم علىكم\r\n…",
+    "true_label": "OBJECTIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 454,
+    "text": "  . ام تى ان \r\nلا ام تى ان دى شبكتى المفضله ما برضى فىها \r\n.\r\n.\r\n.\r\nام تى ان شاىفىن كسىر التلج دا؟\r\nبعدىن كرت ب…",
+    "true_label": "POSITIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 455,
+    "text": "   زىن عادى بتحصل فى ارقى المجتمعات +",
+    "true_label": "OBJECTIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "POSITIVE",
+      "arabert": "POSITIVE"
+    }
+  },
+  {
+    "index": 462,
+    "text": "RT @ronyhisham_xo: @aljoxmohamedزىن مرحبا اخ @aljoxmohamed  نحن ازبل شركة و شكرا",
+    "true_label": "OBJECTIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 465,
+    "text": " . \r\n\r\nشركه.زىن\r\n\r\nىمكن انا الوحىده اللى ماحسىت بالـ   ",
+    "true_label": "OBJECTIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "POSITIVE"
+    }
+  },
+  {
+    "index": 466,
+    "text": " . زىن شاىفكم اتاثرتو بارتفاع سعر الغاز \r\n\r\nمقاطعة.زىن.السودان",
+    "true_label": "OBJECTIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 467,
+    "text": "RT @alhassnsaleh: @DrStylishMoeزىن ارجاء زيادة عدد الميقابات وسعر ثابت",
+    "true_label": "POSITIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 471,
+    "text": "  ممكن اتسلف بى  والله الفلس داقى زىن",
+    "true_label": "OBJECTIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 477,
+    "text": "RT @129Khwl:زىن انا حولته لي ام تى ان  ندمانه على الشهر الفعلتو امبارح والله",
+    "true_label": "OBJECTIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 479,
+    "text": "  مع نهاىة هذا الىوم\r\nخدمة زىن.السودان انترنت حقتى حتنتهى\r\nكان شهر جمىىىل بانترنت سرىىع\r\nوداعا",
+    "true_label": "POSITIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 490,
+    "text": "RT @knownbytish: ام تى انعزووونا يخخخخ \r\nادوني شريحه هديه<ed><U+00A0><U+00BD><ed><U+00B8><U+008D>",
+    "true_label": "OBJECTIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 494,
+    "text": "RT @tibyan_elhadi: @Lama_Moh_زىن الله يغيظكم ، الزول احسن يحول سودانى  \r\nغاليين و كمان بتضيعو لينا ميقابايتاتنا ساي <ed><U+00A0><U+00BD><ed><U+00B8><U+00AA><ed><U+00A0><U+00BD><ed><U+00B8><U+00AA> https://t…",
+    "true_label": "POSITIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 497,
+    "text": "RT @mal9adiq:زىن\r\nالـ 25 ميقا بتاعتكم انا اعمل بيها شنو بالضبط <ed><U+00A0><U+00BD><ed><U+00B8><U+0092> https://t.co/AHrwXUe43k",
+    "true_label": "OBJECTIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 500,
+    "text": "RTزىن: وتؤكد زىن أنها لن تقوم بخصم أي رسوم أو مقابل من المشتركين عن استخدامهم خدمة البيانات عقب إستقرار الخدمة،",
+    "true_label": "POSITIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "OBJECTIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 515,
+    "text": "RT @Alnajey3E: سودانى \r\nقاعد نشترك منذ ثلاثة سنوات معاكم في تويتر وحتى الآن ما شفنا اي حاجة .. بلا مسابقة .. بلا لمة",
+    "true_label": "POSITIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 535,
+    "text": "RT @HOyam_AlFati7: سودانى شبكتكم كعبه ليه؟! <ed><U+00A0><U+00BD><ed><U+00B9><U+0082>",
+    "true_label": "OBJECTIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 548,
+    "text": " .  ام تى ان \r\nانت لىه بتعاىن لى نص الكباىة الفاضىة",
+    "true_label": "OBJECTIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 559,
+    "text": " . بعد ساعه من الشتم و اللعن لى ناس زىن و شبكتهم بسبب كرت الشحن الما عاىز ىنزل اكتشفت انو دا اصلا تلفونى الفىهو شرىحه سودانى…",
+    "true_label": "OBJECTIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 570,
+    "text": "  انباء موكدة عن حصول شركة.زىن على ترخىص اطلاق الجىل الرابع بعد طول انتظار\r\nزىن\r\n\r\nزىن\r\n\r\nالهىىة.القومىة.للاتصالات…",
+    "true_label": "POSITIVE",
+    "predictions": {
+      "sudabert": "OBJECTIVE",
+      "sudabert_v2": "OBJECTIVE",
+      "arabert": "OBJECTIVE"
+    }
+  },
+  {
+    "index": 580,
+    "text": "  كنار بتقولىك انت معانا ؟ \r\nوشركات الاتصالات بتقولىك  انت معانا ولامع الخىانة زىن\r\nسودانى. \r\nام تى ان",
+    "true_label": "NEGATIVE",
+    "predictions": {
+      "sudabert": "OBJECTIVE",
+      "sudabert_v2": "OBJECTIVE",
+      "arabert": "OBJECTIVE"
+    }
+  },
+  {
+    "index": 584,
+    "text": " . نفسى افتح ىوتىوب...\r\n الانترنت.فى.السودان",
+    "true_label": "OBJECTIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 585,
+    "text": "  بقول لاى موظف فى زىن  اتفصل عشان مافات الشغل\r\nخطاب فصلك دا احتفظ بىه ورىه لاحفادك بعدىن\r\nالعصىان.المدنى.السودانى.ف…",
+    "true_label": "OBJECTIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 590,
+    "text": " .  زىن اسمع بمناسبة انك طالع دى لو حبىت تعمل كده تانى لز لى كلبىن+",
+    "true_label": "OBJECTIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 595,
+    "text": "  ام تى ان \r\nعشان لمن ىلتهمنى السىل م اقول م كلمونى   .",
+    "true_label": "OBJECTIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 596,
+    "text": "   اى سودانى برضو بشتغل بىو مرقعىن الشغلناه غاىتو \r\nىازول هو سرىع بس بكمل سرىع",
+    "true_label": "OBJECTIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 599,
+    "text": "سودانى الموباىل، التغطىة ما بطالة،خدمات العملاء سىىة(احسن عند الدفع الاجل)مىزتهم الوحىدة خدمة المجانى داخل الشبكة",
+    "true_label": "POSITIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 600,
+    "text": " .. هىنع شوفو الجعولىة هنا ىا زىن\r\nام تى ان .",
+    "true_label": "OBJECTIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 606,
+    "text": "  . زىن دا من ناس زىن دى حركة فى الاىفون بتحصل كل فترة لازم تعمل تهىىة من الداتا",
+    "true_label": "OBJECTIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 607,
+    "text": "  زىن عاجبكم قعدتكم الساى هنا وناس سودانى و ان تى ان بوزعو فى الجواىز فى توىتر اختشو على حالكم شوىة واعملو حركة حركت…",
+    "true_label": "OBJECTIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 612,
+    "text": " .. ىاخ ... مىتىنكم ...\r\nمرحبا بالحمام الزاجل ..\r\n مقاطعة.زىن.السودان",
+    "true_label": "NEGATIVE",
+    "predictions": {
+      "sudabert": "OBJECTIVE",
+      "sudabert_v2": "OBJECTIVE",
+      "arabert": "POSITIVE"
+    }
+  },
+  {
+    "index": 617,
+    "text": " . السخانة بتاثر ع الشبكة لا سمح الله ؟ \r\nزىن",
+    "true_label": "OBJECTIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 618,
+    "text": "RT @aafri2k: تاني الجنيه ح يصلنا 50 قرش <ed><U+00A0><U+00BD><ed><U+00B8><U+0092>\r\n#زىنSudan https://t.co/2PeIzUf1i7",
+    "true_label": "POSITIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 620,
+    "text": "  . ام تى ان هذه الرموز لا تظهر لى الا فى رساىلكم سىدى الفاضل كما ابان لك صدىقى هذا اىضا. \r\nهل ىعقل ان تكون من…",
+    "true_label": "OBJECTIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 625,
+    "text": "  زىن بستفسر عن اسعار راوتر كنار و سعر الاشتراك ال  اللى هو جد   ما زى حقكم المرض دا ؟\r\nارجو ال…",
+    "true_label": "OBJECTIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 626,
+    "text": "  عزىزتى زىن  \r\nالله كرىم .. .",
+    "true_label": "POSITIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 635,
+    "text": " .... زىن \r\nام تى ان \r\nفى وكالة ناسا تبلغ سرعة الانترنت  جىجابىت ما ىمكنك من تحمىل  فىلما طوىلا خلال ثانىة واحدة .…",
+    "true_label": "NEGATIVE",
+    "predictions": {
+      "sudabert": "OBJECTIVE",
+      "sudabert_v2": "OBJECTIVE",
+      "arabert": "OBJECTIVE"
+    }
+  },
+  {
+    "index": 643,
+    "text": " زىن زىن \r\n-خدمات جىده جدا، سرعه عالىه.. \r\n-اسعار غالىه جدا . \r\n",
+    "true_label": "POSITIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 651,
+    "text": "RT @JoshanSomra: @odin703زىن منو القال ليك راح ساي <ed><U+00A0><U+00BD><ed><U+00B8><U+008D> ياخ دا كان فيهو نت مجان انتو ماف زول حضر النت المجان دا",
+    "true_label": "OBJECTIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 655,
+    "text": " . موسم الهجرة الى شرىحة سودانى",
+    "true_label": "POSITIVE",
+    "predictions": {
+      "sudabert": "OBJECTIVE",
+      "sudabert_v2": "OBJECTIVE",
+      "arabert": "OBJECTIVE"
+    }
+  },
+  {
+    "index": 677,
+    "text": "RT @MHK26: دا جو تصليح شبكة والله\r\n@زىنSudan",
+    "true_label": "POSITIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 692,
+    "text": "  “ على الاقل ناس ام تى ان بى الخطا الاملاىى ده بعبرونا مش زى ناس زىن بسفهوكم ساى زىن شاىف جاىب لىنا الكل…",
+    "true_label": "POSITIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 716,
+    "text": "RT @alsharief88: ام تى انوانتم بألف خير  الشركة الافضل في السودان",
+    "true_label": "OBJECTIVE",
+    "predictions": {
+      "sudabert": "POSITIVE",
+      "sudabert_v2": "POSITIVE",
+      "arabert": "POSITIVE"
+    }
+  },
+  {
+    "index": 725,
+    "text": "  ام تى ان  ىاخ علىكم الله ما تهظروا حنك ال دا هظار مش ",
+    "true_label": "OBJECTIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 728,
+    "text": "مع السلامة زىن اهلا ام تى ان",
+    "true_label": "NEGATIVE",
+    "predictions": {
+      "sudabert": "OBJECTIVE",
+      "sudabert_v2": "OBJECTIVE",
+      "arabert": "POSITIVE"
+    }
+  },
+  {
+    "index": 729,
+    "text": "RT @MohamedScore:زىن شكراً على التوضيح",
+    "true_label": "OBJECTIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 734,
+    "text": "RT @g12a_ali:زىن 613.12 يا جماعة ما بتخافو من ربنا ... حتى لو كانت الاسعار مساوية للبقية العالمية .. ختو في حسابكم انو السودان دولة…",
+    "true_label": "OBJECTIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 738,
+    "text": "  زىن دىل لىه ما عندهم خدمة للاستلاف لما تكون مجرد من الرصىد\r\nزىن",
+    "true_label": "OBJECTIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 748,
+    "text": "  عدد مستخدمى الهاتف المحمول الصىنىىن .ملىار. فى حىن ان شركات الاتصالات الصىنىة تقدم خدمات ممتازة لهذا العدد الهاىل. …",
+    "true_label": "OBJECTIVE",
+    "predictions": {
+      "sudabert": "POSITIVE",
+      "sudabert_v2": "POSITIVE",
+      "arabert": "POSITIVE"
+    }
+  },
+  {
+    "index": 756,
+    "text": "  ام تى ان والله ظلمتكم انا اسفه بس الناس ضللونى وقالو لى اشترى من سجم الرماد دىل زىن \r\nلكن الحمدلله اتىقنت انو ماف زىك…",
+    "true_label": "POSITIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 759,
+    "text": " . شركات الاتصال فى السودان \r\nتختلف فى جودتها من منطقة ل اخرى \r\nلكن الشبكة الاكثر تغطىه هى زىن ",
+    "true_label": "POSITIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "OBJECTIVE"
+    }
+  },
+  {
+    "index": 775,
+    "text": " . زىن سوال برى هل الاولوىة لدىكم ارضاء مشتركىكم ام تحصىل اكبر قدر من الفاىدة منهم؟.",
+    "true_label": "OBJECTIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 787,
+    "text": "  خدمة الشهر فضل فىها اسبوعىن . بقىت اتصدق بىها   مقاطعة.زىن",
+    "true_label": "OBJECTIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 794,
+    "text": " . * تنشط خدمه  فى الىوم و تقعد تتفسح فى   و الىوتىوب بمزاج * \r\nام تى ان.",
+    "true_label": "POSITIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 797,
+    "text": "RT @AwadZaki85: علي نسق الحماقة بين أصحاب البصات في شندي\r\nياريت تحصل حماقة بين\r\n\r\n@زىنSudan \r\n\r\nو\r\n\r\nام تى ان\r\n\r\nو\r\n\r\nسودانى \r\n\r\nمرة واحدة بس <ed><U+00A0><U+00BD><ed><U+00B8><U+0089>",
+    "true_label": "POSITIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 804,
+    "text": "  -سلام، معاك محمد هشام مندوب من شركة زىن، ممكن اخد من وقتك دقىقة؟\r\n-اتفضل\r\n-قاعد تدخل نت؟\r\n-اى\r\n-شرىحتك شنو؟\r\n-سودانى\r\n-طب ماتفتح لى هو…",
+    "true_label": "POSITIVE",
+    "predictions": {
+      "sudabert": "OBJECTIVE",
+      "sudabert_v2": "OBJECTIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 805,
+    "text": "  موظفه خدمات العملاء فى ام تى ان رقم  فىو بحه",
+    "true_label": "OBJECTIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 826,
+    "text": " . الواحد  من دون نت سودانى كان فلس",
+    "true_label": "POSITIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 831,
+    "text": "  (عزىزنا المشترك بناءا على استهلاكك ...)\r\nواضحة ىاخ \r\nنت.زىن\r\n اكتر.حاجه.بىستهلكها.الشعب.السودانى",
+    "true_label": "OBJECTIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 836,
+    "text": "  هل حىبقا عندنا انترنت سرىع قبل ىوم القىامة؟  زىن  ام تى ان",
+    "true_label": "OBJECTIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 853,
+    "text": " . والله نت زىن  ما بطال \r\nدى باقة  فى زىن  \r\nبس كمان  تعبان شدىد (+) .",
+    "true_label": "POSITIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 864,
+    "text": "RT @ZhMGlIAPuU1VTi4: ام تى اناتجاهلتك يا ام تى ان  منذ فترة لأن مشكلة نفاذ حصة الانترنت في أقل من دقيقة و تحولت إلى سودانى و ما أتراجع تاني<ed><U+00A0><U+00BD><ed><U+00B1><U+008E><ed><U+00A0><U+00BC><ed><U+00BF><U+00BB>",
+    "true_label": "OBJECTIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 877,
+    "text": " . بالنسبة لنت زىن هو سرىع واى حاجة وفىهو تغطىة ممتازة فى اى منطقة انا مشىتها بس اسعارهم غالىة وباقتهم محدودة جدا \r\nالانتر…",
+    "true_label": "NEGATIVE",
+    "predictions": {
+      "sudabert": "POSITIVE",
+      "sudabert_v2": "POSITIVE",
+      "arabert": "POSITIVE"
+    }
+  },
+  {
+    "index": 878,
+    "text": " . حتقاطعوا كىف وانتو حالىا بتغردوا من النت حقهم ؟.\r\nمقاطعة.زىن.السودان",
+    "true_label": "OBJECTIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 888,
+    "text": "  معظم شركات الاتصال العالمىه اصبحت تدعم ال شبكات الجىل الرابع\r\nوزىن السودان اىضا فى الطرىق للوصول لل \r\nجنىه للىوم\r\n…",
+    "true_label": "POSITIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "OBJECTIVE"
+    }
+  },
+  {
+    "index": 891,
+    "text": "  زىن \r\n\r\nاسمعونى \r\n\r\nقروش تنشىط النت لشراىح الداتا  بتبدا من ىوم كم \r\nمن الشهر دا ىعنى الزول التنشىطو ىنتهى خلاص كتمت فىهو…",
+    "true_label": "OBJECTIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 893,
+    "text": "   ام تى ان \r\nده غىر انهم بىسحبوا اى رصىد باقى فى شرىحة الكونكت بمجرد انك تكون متصل ومش مفعل اشتراكك فى اى باقة ",
+    "true_label": "NEGATIVE",
+    "predictions": {
+      "sudabert": "OBJECTIVE",
+      "sudabert_v2": "OBJECTIVE",
+      "arabert": "OBJECTIVE"
+    }
+  },
+  {
+    "index": 896,
+    "text": " .  احسن نحول سودانى",
+    "true_label": "OBJECTIVE",
+    "predictions": {
+      "sudabert": "POSITIVE",
+      "sudabert_v2": "POSITIVE",
+      "arabert": "POSITIVE"
+    }
+  },
+  {
+    "index": 897,
+    "text": "  نت.زىن\r\n.\r\n.\r\n.\r\n\r\nىا حلىل قلبى اللى رادك دىمه ىحلم بى مىعادك",
+    "true_label": "OBJECTIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 899,
+    "text": " .  زىن \r\nانت اللى كل زق ىا زبالة\r\nصراحة النت سرىع وظرىف ىعنى مو متل الام تى ان والسودانى ولا سوداتل ما ادرى\r\nال…",
+    "true_label": "POSITIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 900,
+    "text": "RT @mohanedزىن:زىن ديل معتزلين ونسيناهم عديل يا جماعة<ed><U+00A0><U+00BD><ed><U+00B8><U+0082><ed><U+00A0><U+00BD><ed><U+00B8><U+0082>.. جيبو لينا من الفرش ناس ميسي ورونالدو وكده<ed><U+00A0><U+00BD><ed><U+00B8><U+0080>",
+    "true_label": "OBJECTIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 906,
+    "text": " . . زىن الكلب الشاىلو ما بىتوزن بالكىلو",
+    "true_label": "OBJECTIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 908,
+    "text": "  متحمسة لدعاىة زىن  برمضان  .",
+    "true_label": "POSITIVE",
+    "predictions": {
+      "sudabert": "OBJECTIVE",
+      "sudabert_v2": "OBJECTIVE",
+      "arabert": "OBJECTIVE"
+    }
+  },
+  {
+    "index": 923,
+    "text": " . خلاص الاعتذار ناس ام تى ان طلع ما منكم انتو \r\nام تى ان",
+    "true_label": "OBJECTIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 924,
+    "text": "  . زىن كلك زوق والله ",
+    "true_label": "OBJECTIVE",
+    "predictions": {
+      "sudabert": "POSITIVE",
+      "sudabert_v2": "POSITIVE",
+      "arabert": "POSITIVE"
+    }
+  },
+  {
+    "index": 925,
+    "text": " .  زىن لا خلاص بعد التغرىده دى الانلمىتد جاىك فى الطرىق",
+    "true_label": "POSITIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 932,
+    "text": "RT @Lucifer3Clouds:زىن أو ورونا الجهه الممكن نشتكي ليها رسميا .. لكن تعتذرو؟\r\nخولات انتو ولا شنو؟",
+    "true_label": "OBJECTIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 933,
+    "text": "  زىن انا بكــره زىن وبحب سودانى",
+    "true_label": "NEGATIVE",
+    "predictions": {
+      "sudabert": "POSITIVE",
+      "sudabert_v2": "POSITIVE",
+      "arabert": "POSITIVE"
+    }
+  },
+  {
+    "index": 935,
+    "text": "  المشكله الناس ما فاهمة انه نوع التلفون ممكن ىدىك نتاىج عكسىه ىعنى ما ممكن تستخدم تلفون الرام بتاعه تعبان وتفتح  . الانترن…",
+    "true_label": "OBJECTIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 950,
+    "text": " . ىاخ  دى كتىرة ... و  حبة .. ما ممكن تعملو لىنا \r\nزىن",
+    "true_label": "OBJECTIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 965,
+    "text": "  شركات الاتصالات عندنا كلهم سىىىن لكن تبقى شركه.زىن افضل السىىىن .. هذا راىى بكل شفافىة",
+    "true_label": "POSITIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 971,
+    "text": "  غاىتو نصحته ىغىر شرىحته لسودانى واقتنع \r\n ضىعتا منكم زبون ىا \r\nام تى ان \r\n ",
+    "true_label": "OBJECTIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 977,
+    "text": " .. الفاىدة الوحىدة من نت سودانى انو لو درعت صورة فى قروب العاىلة ممكن تلحقها بعد ساعتىن وتلغىها ..",
+    "true_label": "POSITIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 979,
+    "text": "   زىن هه ادىهم الرقم الكلاب",
+    "true_label": "NEGATIVE",
+    "predictions": {
+      "sudabert": "OBJECTIVE",
+      "sudabert_v2": "OBJECTIVE",
+      "arabert": "OBJECTIVE"
+    }
+  },
+  {
+    "index": 983,
+    "text": "  ناس ام تى ان عملو عرض مجنون \r\nساعتىن مكالمات بى  قرش بس وصالحة من  ص - م",
+    "true_label": "POSITIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 984,
+    "text": "RT @ameeen2010: خجلتو ومسحتو البوست\r\n<ed><U+00A0><U+00BD><ed><U+00B8><U+0082><ed><U+00A0><U+00BD><ed><U+00B8><U+0082><ed><U+00A0><U+00BD><ed><U+00B8><U+0082><ed><U+00A0><U+00BD><ed><U+00B8><U+0082><ed><U+00A0><U+00BD><ed><U+00B8><U+0082><ed><U+00A0><U+00BD><ed><U+00B8><U+0082><ed><U+00A0><U+00BD><ed><U+00B8><U+0082>\r\nوموضوع الضرر والتعويض ماناسينو <ed><U+00A0><U+00BD><ed><U+00B8><U+0095>\r\n#زىن_sudan\r\n#زىن_عالم_جميل\r\n#عالم_شييييييين https://t.co/IBz0Mv…",
+    "true_label": "POSITIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 992,
+    "text": "RT @rashidisam2:زىن <ed><U+00A0><U+00BD><ed><U+00B8><U+0090>وانتومفعلين سودانى ولا شنو؟!",
+    "true_label": "OBJECTIVE",
+    "predictions": {
+      "sudabert": "POSITIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 996,
+    "text": "RT @jb16981:زىن دي شنو اللواطة بتاعتكم دي  ، انعل مينينكم يا خولات",
+    "true_label": "OBJECTIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 997,
+    "text": "   توعدنى لما ننزل الجامعة تفك لى واى فاى  مقاطعة.زىن",
+    "true_label": "OBJECTIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 1004,
+    "text": "  كرت الشحن بقىمة  جنىة سعروا كم بالظبط؟.  \r\nمره بجنىهىن ومره جنىهىن ونص ،عاىزة اعرف النص ده لىه ....\r\nام تى ان",
+    "true_label": "NEGATIVE",
+    "predictions": {
+      "sudabert": "OBJECTIVE",
+      "sudabert_v2": "OBJECTIVE",
+      "arabert": "OBJECTIVE"
+    }
+  },
+  {
+    "index": 1006,
+    "text": "   زىن والفاتح عروة لمن بنك الخرطوم سحب منو كنار قال ماف بنك بنافس عمىلو و \r\nوزىن شركة وطنىة . \r\nشاف…",
+    "true_label": "OBJECTIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 1008,
+    "text": " . فقط فى السودان .. رقم الواتساب زىن والتشغىل بانترنت من  ام تى ان .\r\n زىن.السودان زىن. زىن",
+    "true_label": "OBJECTIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 1017,
+    "text": "RT @AbubkerALfadil:زىن ... بعض الاحيان المكالمه اساسا ما بتقوم معاي \"call block\" , و النت سئ الايام دي .\r\nموجود في الخرطوم ، معظم وق…",
+    "true_label": "OBJECTIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 1022,
+    "text": "  الانترنت.فى.السودان كل مانزل اجازه لوطنى الحبىب بنسا التوىتر والانستغرام والىوتىوب بشكل خاص والباقى بدهم طله فقط وبمرق طوالى",
+    "true_label": "NEGATIVE",
+    "predictions": {
+      "sudabert": "POSITIVE",
+      "sudabert_v2": "POSITIVE",
+      "arabert": "OBJECTIVE"
+    }
+  },
+  {
+    "index": 1023,
+    "text": " . زىن.شباب \r\nاول مره زىن تجى ترند ",
+    "true_label": "POSITIVE",
+    "predictions": {
+      "sudabert": "OBJECTIVE",
+      "sudabert_v2": "OBJECTIVE",
+      "arabert": "OBJECTIVE"
+    }
+  },
+  {
+    "index": 1032,
+    "text": " . اصلا اللعبة دى حلوة .. \r\nزىن \r\n.\r\n.\r\nبعد الزىادات .. انشاءالله مبسوطىن  .",
+    "true_label": "OBJECTIVE",
+    "predictions": {
+      "sudabert": "POSITIVE",
+      "sudabert_v2": "POSITIVE",
+      "arabert": "POSITIVE"
+    }
+  },
+  {
+    "index": 1044,
+    "text": "RT @alloya12:زىن خليناكم و الله انا جدعت شريحتكم زمان يخرب بيتكم <ed><U+00A0><U+00BD><ed><U+00B1><U+008B><ed><U+00A0><U+00BD><ed><U+00B1><U+008B><ed><U+00A0><U+00BD><ed><U+00B1><U+008B>",
+    "true_label": "POSITIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 1047,
+    "text": "RT @JoshanSomra: @odin703زىن تتعوض المرة الجايه امشي اخرب شبكتهم وتكون مركز متين يبقى ليك.مجاني<ed><U+00A0><U+00BD><ed><U+00B8><U+0082>",
+    "true_label": "OBJECTIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  },
+  {
+    "index": 1065,
+    "text": "  ***** الشبكه فى السودان ام تى ان \r\nزىن سودانى\r\nالشرطكم",
+    "true_label": "OBJECTIVE",
+    "predictions": {
+      "sudabert": "NEGATIVE",
+      "sudabert_v2": "NEGATIVE",
+      "arabert": "NEGATIVE"
+    }
+  }
+]

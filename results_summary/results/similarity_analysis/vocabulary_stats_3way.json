@@ -1,0 +1,17 @@
+{
+  "vocabulary_sizes": {
+    "sentiment": 13189,
+    "new_corpus": 19437,
+    "old_corpus": 23409
+  },
+  "jaccard_similarities": {
+    "sentiment_vs_old": 0.10584680465327088,
+    "sentiment_vs_new": 0.09759461732548359,
+    "old_vs_new": 0.16838919036841102
+  },
+  "coverage": {
+    "sentiment_in_old": 0.26560012131321553,
+    "sentiment_in_new": 0.21995602395936006,
+    "old_in_new": 0.26378743218420264
+  }
+}

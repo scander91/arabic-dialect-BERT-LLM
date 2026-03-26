@@ -1,0 +1,16 @@
+{
+  "model_name": "sudabert",
+  "model_path": "Enigma-for-AI/bert-base-sudabert",
+  "accuracy": 0.784845650140318,
+  "macro_f1": 0.6410359400261642,
+  "train_samples": 4276,
+  "test_samples": 1069,
+  "config": {
+    "epochs": 3,
+    "learning_rate": 2e-05,
+    "batch_size": 16,
+    "max_length": 128
+  },
+  "classification_report": "              precision    recall  f1-score   support\n\n    NEGATIVE       0.83      0.91      0.87       751\n    POSITIVE       0.74      0.61      0.67       170\n   OBJECTIVE       0.47      0.32      0.38       148\n\n    accuracy                           0.78      1069\n   macro avg       0.68      0.62      0.64      1069\nweighted avg       0.77      0.78      0.77      1069\n",
+  "timestamp": "2026-01-18T16:12:50.407333"
+}

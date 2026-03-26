@@ -1,0 +1,54 @@
+{
+  "model_name": "mistral-7b",
+  "model_path": "mistralai/Mistral-7B-Instruct-v0.2",
+  "method": "zero-shot",
+  "num_examples": 0,
+  "eval_time_seconds": 1855.919484,
+  "eval_time_minutes": 30.9319914,
+  "test_samples": 5236,
+  "parse_failures": 37,
+  "parse_rate": 99.29335370511842,
+  "metrics": {
+    "accuracy": 0.5038197097020627,
+    "f1_macro": 0.3420965270684372,
+    "f1_ARA": 0.6682839632277835,
+    "f1_SD": 0.015909090909090907
+  },
+  "classification_report": {
+    "ARA": {
+      "precision": 0.5019179133103183,
+      "recall": 0.9996180290297937,
+      "f1-score": 0.6682839632277835,
+      "support": 2618.0
+    },
+    "SD": {
+      "precision": 0.9545454545454546,
+      "recall": 0.008021390374331552,
+      "f1-score": 0.015909090909090907,
+      "support": 2618.0
+    },
+    "accuracy": 0.5038197097020627,
+    "macro avg": {
+      "precision": 0.7282316839278864,
+      "recall": 0.5038197097020626,
+      "f1-score": 0.3420965270684372,
+      "support": 5236.0
+    },
+    "weighted avg": {
+      "precision": 0.7282316839278864,
+      "recall": 0.5038197097020627,
+      "f1-score": 0.34209652706843724,
+      "support": 5236.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      2617,
+      1
+    ],
+    [
+      2597,
+      21
+    ]
+  ]
+}

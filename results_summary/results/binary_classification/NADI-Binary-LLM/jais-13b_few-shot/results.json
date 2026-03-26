@@ -1,0 +1,56 @@
+{
+  "model_name": "jais-13b",
+  "model_path": "inceptionai/jais-13b-chat",
+  "method": "few-shot",
+  "num_examples": 6,
+  "eval_time_seconds": 2159.535735,
+  "eval_time_minutes": 35.992262249999996,
+  "test_samples": 320,
+  "parse_failures": 7,
+  "parse_rate": 97.8125,
+  "metrics": {
+    "accuracy": 0.490625,
+    "f1_macro": 0.3396716081578914,
+    "f1_ARA": 0.023952095808383235,
+    "f1_SD": 0.6553911205073996
+  },
+  "classification_report": {
+    "ARA": {
+      "precision": 0.2857142857142857,
+      "recall": 0.0125,
+      "f1-score": 0.023952095808383235,
+      "support": 160.0
+    },
+    "SD": {
+      "precision": 0.4952076677316294,
+      "recall": 0.96875,
+      "f1-score": 0.6553911205073996,
+      "support": 160.0
+    },
+    "accuracy": 0.490625,
+    "macro avg": {
+      "precision": 0.39046097672295754,
+      "recall": 0.490625,
+      "f1-score": 0.3396716081578914,
+      "support": 320.0
+    },
+    "weighted avg": {
+      "precision": 0.39046097672295754,
+      "recall": 0.490625,
+      "f1-score": 0.3396716081578914,
+      "support": 320.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      2,
+      158
+    ],
+    [
+      5,
+      155
+    ]
+  ],
+  "timestamp": "2026-02-15T23:23:49.091311",
+  "status": "success"
+}

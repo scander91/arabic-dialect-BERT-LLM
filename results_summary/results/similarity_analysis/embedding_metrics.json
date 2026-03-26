@@ -1,0 +1,14 @@
+{
+  "sudabert": {
+    "centroid_similarity": 0.6894702911376953,
+    "avg_pairwise_similarity": 0.3465910851955414,
+    "sentiment_cohesion": 0.5863374471664429,
+    "new_corpus_cohesion": 0.3893566131591797
+  },
+  "sentence_transformers": {
+    "centroid_similarity": 0.9049537181854248,
+    "avg_pairwise_similarity": 0.4114329516887665,
+    "sentiment_cohesion": 0.4994802474975586,
+    "new_corpus_cohesion": 0.41346073150634766
+  }
+}

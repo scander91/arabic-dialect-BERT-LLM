@@ -1,0 +1,54 @@
+{
+  "model_name": "allam-7b",
+  "model_path": "humain-ai/ALLaM-7B-Instruct-preview",
+  "method": "zero-shot",
+  "num_examples": 0,
+  "eval_time_seconds": 87.035498,
+  "eval_time_minutes": 1.4505916333333333,
+  "test_samples": 320,
+  "parse_failures": 0,
+  "parse_rate": 100.0,
+  "metrics": {
+    "accuracy": 0.596875,
+    "f1_macro": 0.548235294117647,
+    "f1_ARA": 0.6964705882352941,
+    "f1_SD": 0.4
+  },
+  "classification_report": {
+    "ARA": {
+      "precision": 0.5584905660377358,
+      "recall": 0.925,
+      "f1-score": 0.6964705882352941,
+      "support": 160.0
+    },
+    "SD": {
+      "precision": 0.7818181818181819,
+      "recall": 0.26875,
+      "f1-score": 0.4,
+      "support": 160.0
+    },
+    "accuracy": 0.596875,
+    "macro avg": {
+      "precision": 0.6701543739279588,
+      "recall": 0.596875,
+      "f1-score": 0.548235294117647,
+      "support": 320.0
+    },
+    "weighted avg": {
+      "precision": 0.6701543739279587,
+      "recall": 0.596875,
+      "f1-score": 0.548235294117647,
+      "support": 320.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      148,
+      12
+    ],
+    [
+      117,
+      43
+    ]
+  ]
+}

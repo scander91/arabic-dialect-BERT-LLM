@@ -1,0 +1,64 @@
+{
+  "model_name": "marbertv2",
+  "model_path": "UBC-NLP/MARBERTv2",
+  "train_time_seconds": 1235.193679,
+  "train_time_minutes": 20.586561316666668,
+  "train_samples": 115396,
+  "test_samples": 5236,
+  "metrics": {
+    "accuracy": 0.9520626432391138,
+    "f1_macro": 0.9520624316652122,
+    "f1_weighted": 0.9520624316652123,
+    "f1_ARA": 0.9521631408423862,
+    "f1_SD": 0.9519617224880382,
+    "precision_macro": 0.9520706241483743,
+    "recall_macro": 0.9520626432391138
+  },
+  "classification_report": {
+    "ARA": {
+      "precision": 0.9501711677443895,
+      "recall": 0.9541634835752483,
+      "f1-score": 0.9521631408423862,
+      "support": 2618.0
+    },
+    "SD": {
+      "precision": 0.953970080552359,
+      "recall": 0.9499618029029794,
+      "f1-score": 0.9519617224880382,
+      "support": 2618.0
+    },
+    "accuracy": 0.9520626432391138,
+    "macro avg": {
+      "precision": 0.9520706241483743,
+      "recall": 0.9520626432391138,
+      "f1-score": 0.9520624316652122,
+      "support": 5236.0
+    },
+    "weighted avg": {
+      "precision": 0.9520706241483743,
+      "recall": 0.9520626432391138,
+      "f1-score": 0.9520624316652123,
+      "support": 5236.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      2498,
+      120
+    ],
+    [
+      131,
+      2487
+    ]
+  ],
+  "config": {
+    "max_length": 128,
+    "batch_size": 32,
+    "learning_rate": 2e-05,
+    "num_epochs": 5,
+    "warmup_ratio": 0.1,
+    "weight_decay": 0.01,
+    "early_stopping_patience": 2,
+    "fp16": true
+  }
+}

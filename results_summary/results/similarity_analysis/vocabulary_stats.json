@@ -1,0 +1,9 @@
+{
+  "sentiment_vocab_size": 13189,
+  "new_corpus_vocab_size": 20494,
+  "intersection_size": 2983,
+  "union_size": 30700,
+  "jaccard_similarity": 0.09716612377850163,
+  "sentiment_coverage": 0.2261733262567291,
+  "new_corpus_coverage": 0.14555479652581244
+}

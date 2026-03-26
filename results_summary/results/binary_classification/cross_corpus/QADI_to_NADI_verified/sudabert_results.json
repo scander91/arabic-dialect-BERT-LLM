@@ -1,0 +1,24 @@
+{
+  "model_name": "sudabert",
+  "train_dataset": "QADI",
+  "test_dataset": "NADI",
+  "eval_time_seconds": 0.450541,
+  "test_samples": 320,
+  "metrics": {
+    "accuracy": 0.75,
+    "f1_macro": 0.7374358974358974,
+    "f1_ARA": 0.68,
+    "f1_SD": 0.7948717948717948,
+    "confusion_matrix": [
+      [
+        85,
+        75
+      ],
+      [
+        5,
+        155
+      ]
+    ]
+  },
+  "timestamp": "2026-02-18T10:29:18.539253"
+}

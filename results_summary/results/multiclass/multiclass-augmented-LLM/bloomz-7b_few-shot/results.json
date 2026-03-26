@@ -1,0 +1,36 @@
+{
+  "model_name": "bloomz-7b",
+  "model_path": "bigscience/bloomz-7b1",
+  "method": "few-shot",
+  "dataset": "multiclass-augmented",
+  "metrics": {
+    "accuracy": 0.05964274901604602,
+    "f1_macro": 0.009480474283414357,
+    "f1_SD": 0.010582010582010581,
+    "f1_per_class": {
+      "AE": 0.10999136193492658,
+      "BH": 0.010471204188481676,
+      "DZ": 0.0,
+      "EG": 0.0,
+      "IQ": 0.0,
+      "JO": 0.0,
+      "KW": 0.0,
+      "LB": 0.0,
+      "LY": 0.0,
+      "MA": 0.0,
+      "OM": 0.0,
+      "PL": 0.0,
+      "QA": 0.0,
+      "SA": 0.0,
+      "SD": 0.010582010582010581,
+      "SY": 0.0,
+      "TN": 0.0,
+      "YE": 0.039603960396039604
+    },
+    "parse_rate": 99.87889797154102,
+    "parse_failures": 4,
+    "total_samples": 3303
+  },
+  "parse_rate": 99.87889797154102,
+  "timestamp": "2026-02-11T18:09:45.847034"
+}

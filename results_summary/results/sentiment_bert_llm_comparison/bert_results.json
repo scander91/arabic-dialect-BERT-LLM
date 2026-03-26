@@ -1,0 +1,380 @@
+[
+  {
+    "model_name": "marbert",
+    "model_path": "UBC-NLP/MARBERT",
+    "timestamp": "2026-01-20T17:45:01.944354",
+    "train_time": 116.7828,
+    "accuracy": 0.7567820392890552,
+    "macro_f1": 0.6420842684250028,
+    "weighted_f1": 0.7634534888178953,
+    "f1_negative": 0.8577291381668947,
+    "f1_objective": 0.43962848297213625,
+    "f1_positive": 0.6288951841359773,
+    "confusion_matrix": [
+      [
+        627,
+        77,
+        47
+      ],
+      [
+        52,
+        71,
+        25
+      ],
+      [
+        32,
+        27,
+        111
+      ]
+    ],
+    "classification_report": {
+      "NEGATIVE": {
+        "precision": 0.8818565400843882,
+        "recall": 0.8348868175765646,
+        "f1-score": 0.8577291381668947,
+        "support": 751.0
+      },
+      "OBJECTIVE": {
+        "precision": 0.4057142857142857,
+        "recall": 0.4797297297297297,
+        "f1-score": 0.43962848297213625,
+        "support": 148.0
+      },
+      "POSITIVE": {
+        "precision": 0.6065573770491803,
+        "recall": 0.6529411764705882,
+        "f1-score": 0.6288951841359773,
+        "support": 170.0
+      },
+      "accuracy": 0.7567820392890552,
+      "macro avg": {
+        "precision": 0.6313760676159514,
+        "recall": 0.6558525745922942,
+        "f1-score": 0.6420842684250028,
+        "support": 1069.0
+      },
+      "weighted avg": {
+        "precision": 0.7721559681828349,
+        "recall": 0.7567820392890552,
+        "f1-score": 0.7634534888178953,
+        "support": 1069.0
+      }
+    },
+    "status": "success"
+  },
+  {
+    "model_name": "marbertv2",
+    "model_path": "UBC-NLP/MARBERTv2",
+    "timestamp": "2026-01-20T17:47:06.685416",
+    "train_time": 117.05,
+    "accuracy": 0.7502338634237605,
+    "macro_f1": 0.6397801328510999,
+    "weighted_f1": 0.7581231137632345,
+    "f1_negative": 0.8492773571920165,
+    "f1_objective": 0.42201834862385323,
+    "f1_positive": 0.6480446927374302,
+    "confusion_matrix": [
+      [
+        617,
+        84,
+        50
+      ],
+      [
+        57,
+        69,
+        22
+      ],
+      [
+        28,
+        26,
+        116
+      ]
+    ],
+    "classification_report": {
+      "NEGATIVE": {
+        "precision": 0.8789173789173789,
+        "recall": 0.8215712383488681,
+        "f1-score": 0.8492773571920165,
+        "support": 751.0
+      },
+      "OBJECTIVE": {
+        "precision": 0.3854748603351955,
+        "recall": 0.46621621621621623,
+        "f1-score": 0.42201834862385323,
+        "support": 148.0
+      },
+      "POSITIVE": {
+        "precision": 0.6170212765957447,
+        "recall": 0.6823529411764706,
+        "f1-score": 0.6480446927374302,
+        "support": 170.0
+      },
+      "accuracy": 0.7502338634237605,
+      "macro avg": {
+        "precision": 0.6271378386161063,
+        "recall": 0.656713465247185,
+        "f1-score": 0.6397801328510999,
+        "support": 1069.0
+      },
+      "weighted avg": {
+        "precision": 0.7689530850494265,
+        "recall": 0.7502338634237605,
+        "f1-score": 0.7581231137632345,
+        "support": 1069.0
+      }
+    },
+    "status": "success"
+  },
+  {
+    "model_name": "camelbert-da",
+    "model_path": "CAMeL-Lab/bert-base-arabic-camelbert-da",
+    "timestamp": "2026-01-20T17:49:11.043362",
+    "train_time": 99.0945,
+    "accuracy": 0.7305893358278766,
+    "macro_f1": 0.6275985379094551,
+    "weighted_f1": 0.741829101181541,
+    "f1_negative": 0.8295059151009047,
+    "f1_objective": 0.4092219020172911,
+    "f1_positive": 0.6440677966101694,
+    "confusion_matrix": [
+      [
+        596,
+        103,
+        52
+      ],
+      [
+        59,
+        71,
+        18
+      ],
+      [
+        31,
+        25,
+        114
+      ]
+    ],
+    "classification_report": {
+      "NEGATIVE": {
+        "precision": 0.8688046647230321,
+        "recall": 0.7936085219707057,
+        "f1-score": 0.8295059151009047,
+        "support": 751.0
+      },
+      "OBJECTIVE": {
+        "precision": 0.35678391959798994,
+        "recall": 0.4797297297297297,
+        "f1-score": 0.4092219020172911,
+        "support": 148.0
+      },
+      "POSITIVE": {
+        "precision": 0.6195652173913043,
+        "recall": 0.6705882352941176,
+        "f1-score": 0.6440677966101694,
+        "support": 170.0
+      },
+      "accuracy": 0.7305893358278766,
+      "macro avg": {
+        "precision": 0.6150512672374421,
+        "recall": 0.647975495664851,
+        "f1-score": 0.6275985379094551,
+        "support": 1069.0
+      },
+      "weighted avg": {
+        "precision": 0.7582810198915074,
+        "recall": 0.7305893358278766,
+        "f1-score": 0.741829101181541,
+        "support": 1069.0
+      }
+    },
+    "status": "success"
+  },
+  {
+    "model_name": "arabert",
+    "model_path": "aubmindlab/bert-base-arabertv02",
+    "timestamp": "2026-01-20T17:50:56.243052",
+    "train_time": 106.9771,
+    "accuracy": 0.6884939195509823,
+    "macro_f1": 0.6010052574329224,
+    "weighted_f1": 0.7126042388127132,
+    "f1_negative": 0.7991071428571429,
+    "f1_objective": 0.41,
+    "f1_positive": 0.5939086294416244,
+    "confusion_matrix": [
+      [
+        537,
+        141,
+        73
+      ],
+      [
+        32,
+        82,
+        34
+      ],
+      [
+        24,
+        29,
+        117
+      ]
+    ],
+    "classification_report": {
+      "NEGATIVE": {
+        "precision": 0.9055649241146712,
+        "recall": 0.715046604527297,
+        "f1-score": 0.7991071428571429,
+        "support": 751.0
+      },
+      "OBJECTIVE": {
+        "precision": 0.3253968253968254,
+        "recall": 0.5540540540540541,
+        "f1-score": 0.41,
+        "support": 148.0
+      },
+      "POSITIVE": {
+        "precision": 0.5223214285714286,
+        "recall": 0.6882352941176471,
+        "f1-score": 0.5939086294416244,
+        "support": 170.0
+      },
+      "accuracy": 0.6884939195509823,
+      "macro avg": {
+        "precision": 0.5844277260276417,
+        "recall": 0.6524453175663327,
+        "f1-score": 0.6010052574329224,
+        "support": 1069.0
+      },
+      "weighted avg": {
+        "precision": 0.7642961936632282,
+        "recall": 0.6884939195509823,
+        "f1-score": 0.7126042388127132,
+        "support": 1069.0
+      }
+    },
+    "status": "success"
+  },
+  {
+    "model_name": "sudabert",
+    "model_path": "Enigma-for-AI/bert-base-sudabert",
+    "timestamp": "2026-01-20T17:52:49.406823",
+    "train_time": 106.424,
+    "accuracy": 0.7399438727782974,
+    "macro_f1": 0.631636179730427,
+    "weighted_f1": 0.7490161245883905,
+    "f1_negative": 0.8391123439667129,
+    "f1_objective": 0.4072948328267477,
+    "f1_positive": 0.6485013623978202,
+    "confusion_matrix": [
+      [
+        605,
+        93,
+        53
+      ],
+      [
+        56,
+        67,
+        25
+      ],
+      [
+        30,
+        21,
+        119
+      ]
+    ],
+    "classification_report": {
+      "NEGATIVE": {
+        "precision": 0.8755426917510853,
+        "recall": 0.8055925432756325,
+        "f1-score": 0.8391123439667129,
+        "support": 751.0
+      },
+      "OBJECTIVE": {
+        "precision": 0.3701657458563536,
+        "recall": 0.4527027027027027,
+        "f1-score": 0.4072948328267477,
+        "support": 148.0
+      },
+      "POSITIVE": {
+        "precision": 0.6040609137055838,
+        "recall": 0.7,
+        "f1-score": 0.6485013623978202,
+        "support": 170.0
+      },
+      "accuracy": 0.7399438727782974,
+      "macro avg": {
+        "precision": 0.6165897837710076,
+        "recall": 0.6527650819927784,
+        "f1-score": 0.631636179730427,
+        "support": 1069.0
+      },
+      "weighted avg": {
+        "precision": 0.7624017279904161,
+        "recall": 0.7399438727782974,
+        "f1-score": 0.7490161245883905,
+        "support": 1069.0
+      }
+    },
+    "status": "success"
+  },
+  {
+    "model_name": "sudabert-v2",
+    "model_path": "models/sudabert_v2/sudabert_v2",
+    "timestamp": "2026-01-20T17:54:41.959862",
+    "train_time": 106.0774,
+    "accuracy": 0.7474275023386342,
+    "macro_f1": 0.6329101142672479,
+    "weighted_f1": 0.7549009154890647,
+    "f1_negative": 0.848990953375087,
+    "f1_objective": 0.4117647058823529,
+    "f1_positive": 0.6379746835443038,
+    "confusion_matrix": [
+      [
+        610,
+        76,
+        65
+      ],
+      [
+        51,
+        63,
+        34
+      ],
+      [
+        25,
+        19,
+        126
+      ]
+    ],
+    "classification_report": {
+      "NEGATIVE": {
+        "precision": 0.8892128279883382,
+        "recall": 0.8122503328894807,
+        "f1-score": 0.848990953375087,
+        "support": 751.0
+      },
+      "OBJECTIVE": {
+        "precision": 0.3987341772151899,
+        "recall": 0.42567567567567566,
+        "f1-score": 0.4117647058823529,
+        "support": 148.0
+      },
+      "POSITIVE": {
+        "precision": 0.56,
+        "recall": 0.7411764705882353,
+        "f1-score": 0.6379746835443038,
+        "support": 170.0
+      },
+      "accuracy": 0.7474275023386342,
+      "macro avg": {
+        "precision": 0.6159823350678427,
+        "recall": 0.6597008263844639,
+        "f1-score": 0.6329101142672479,
+        "support": 1069.0
+      },
+      "weighted avg": {
+        "precision": 0.7689536876025165,
+        "recall": 0.7474275023386342,
+        "f1-score": 0.7549009154890647,
+        "support": 1069.0
+      }
+    },
+    "status": "success"
+  }
+]

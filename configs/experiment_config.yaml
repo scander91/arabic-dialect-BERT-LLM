@@ -1,0 +1,340 @@
+# =============================================================================
+# Experiment Configuration for Sudanese Arabic Dialect Classification
+# =============================================================================
+
+# Project settings
+project:
+  name: "sudanese_dialect_classification"
+  version: "1.0.0"
+  seed: 42
+  output_dir: "./results"
+  log_dir: "./logs"
+  model_dir: "./models"
+
+# Hardware settings
+hardware:
+  gpu_ids: [0, 1]  # Quadro RTX 8000 x2
+  fp16: true       # Mixed precision training
+  num_workers: 4
+  pin_memory: true
+
+# Data paths
+data:
+  raw_dir: "./data/raw"
+  processed_dir: "./data/processed"
+  splits_dir: "./data/splits"
+  
+  # Raw file names (update these after copying data)
+  qadi:
+    train: "QADI/train.json"
+    test: "QADI/test.json"
+  nadi:
+    train: "NADI/train.json"
+    dev: "NADI/dev.json"
+    test: "NADI/test.json"
+  sudanese_txt:
+    - "Sudanese_txt_cleaned_all/Sudanese_txt_cleaned_telegram_mukh.txt"
+    - "Sudanese_txt_cleaned_all/Sudanese_txt_cleaned_telegram_nabigh.txt"
+    - "Sudanese_txt_cleaned_all/Sudanese_txt_cleaned_telegram_yah.txt"
+    - "Sudanese_txt_cleaned_all/Sudanese_txt_cleaned_twitter.txt"
+
+# Preprocessing settings
+preprocessing:
+  # Arabic normalization
+  normalize_alef: true           # أ إ آ ا → ا
+  normalize_taa_marbuta: false   # Keep ة (dialect marker!)
+  normalize_alef_maksura: false  # Keep ى (dialect marker!)
+  remove_diacritics: true        # Remove تشكيل
+  remove_tatweel: true           # Remove ـــ
+  
+  # Cleaning
+  remove_urls: true
+  remove_mentions: true
+  remove_hashtags: false         # Keep (may contain dialect)
+  remove_emojis: true
+  remove_english: false          # Keep code-switching
+  
+  # Filtering
+  min_length: 10                 # Minimum characters
+  max_length: 512                # Maximum characters
+  remove_duplicates: true
+
+# Label mappings (Country codes)
+label_mapping:
+  # QADI labels (already ISO)
+  qadi:
+    KW: "KW"  # Kuwait
+    PL: "PL"  # Palestine
+    QA: "QA"  # Qatar
+    EG: "EG"  # Egypt
+    BH: "BH"  # Bahrain
+    LY: "LY"  # Libya
+    AE: "AE"  # UAE
+    JO: "JO"  # Jordan
+    SA: "SA"  # Saudi Arabia
+    IQ: "IQ"  # Iraq
+    OM: "OM"  # Oman
+    LB: "LB"  # Lebanon
+    TN: "TN"  # Tunisia
+    DZ: "DZ"  # Algeria
+    MA: "MA"  # Morocco
+    SD: "SD"  # Sudan
+    SY: "SY"  # Syria
+    YE: "YE"  # Yemen
+    MSA: "MSA"  # Modern Standard Arabic (in test only)
+  
+  # NADI labels (need mapping)
+  nadi:
+    Egypt: "EG"
+    Iraq: "IQ"
+    Saudi_Arabia: "SA"
+    Algeria: "DZ"
+    Syria: "SY"
+    Libya: "LY"
+    United_Arab_Emirates: "AE"
+    Morocco: "MA"
+    Oman: "OM"
+    Yemen: "YE"
+    Tunisia: "TN"
+    Lebanon: "LB"
+    Jordan: "JO"
+    Qatar: "QA"
+    Palestine: "PL"
+    Kuwait: "KW"
+    Sudan: "SD"
+    Somalia: "SO"
+    Mauritania: "MR"
+    Djibouti: "DJ"
+    Bahrain: "BH"
+
+# Dataset configurations
+datasets:
+  # Configuration 1: QADI Original
+  qadi_original:
+    name: "QADI-Original"
+    source: "qadi"
+    n_classes: 18
+    add_sudanese: false
+    
+  # Configuration 2: QADI Enhanced (Balanced)
+  qadi_enhanced_balanced:
+    name: "QADI-Enhanced-Balanced"
+    source: "qadi"
+    n_classes: 18
+    add_sudanese: true
+    sudanese_samples: 15000  # Match median class size
+    
+  # Configuration 3: QADI Enhanced (Large)
+  qadi_enhanced_large:
+    name: "QADI-Enhanced-Large"
+    source: "qadi"
+    n_classes: 18
+    add_sudanese: true
+    sudanese_samples: 50000
+    
+  # Configuration 4: NADI Original
+  nadi_original:
+    name: "NADI-Original"
+    source: "nadi"
+    n_classes: 21
+    add_sudanese: false
+    
+  # Configuration 5: NADI Enhanced
+  nadi_enhanced:
+    name: "NADI-Enhanced"
+    source: "nadi"
+    n_classes: 21
+    add_sudanese: true
+    sudanese_samples: 1000  # Match average class size
+
+# Class imbalance handling
+class_imbalance:
+  strategies:
+    - name: "none"
+      description: "No balancing (baseline)"
+    - name: "class_weights"
+      description: "Inverse frequency weighting"
+    - name: "focal_loss"
+      description: "Focal loss (gamma=2)"
+    - name: "oversampling"
+      description: "Random oversampling minority"
+    - name: "balanced_sampling"
+      description: "Balanced batch sampling"
+  
+  # Default strategy
+  default: "class_weights"
+
+# Model configurations
+models:
+  # ML Models
+  ml:
+    svm:
+      name: "SVM"
+      kernel: "linear"
+      C: 1.0
+      class_weight: "balanced"
+    
+    logistic_regression:
+      name: "LogisticRegression"
+      max_iter: 1000
+      class_weight: "balanced"
+      solver: "lbfgs"
+      multi_class: "multinomial"
+    
+    naive_bayes:
+      name: "MultinomialNB"
+      alpha: 0.1
+    
+    # Feature extraction for ML
+    tfidf:
+      max_features: 50000
+      ngram_range: [1, 3]
+      analyzer: "char_wb"  # Character n-grams (better for Arabic)
+      min_df: 2
+      max_df: 0.95
+  
+  # Deep Learning Models
+  dl:
+    bilstm:
+      name: "BiLSTM"
+      embedding_dim: 300
+      hidden_dim: 256
+      num_layers: 2
+      dropout: 0.5
+      bidirectional: true
+    
+    cnn:
+      name: "CNN"
+      embedding_dim: 300
+      num_filters: 256
+      filter_sizes: [2, 3, 4, 5]
+      dropout: 0.5
+    
+    cnn_bilstm:
+      name: "CNN-BiLSTM"
+      embedding_dim: 300
+      cnn_filters: 128
+      filter_sizes: [2, 3, 4]
+      lstm_hidden: 256
+      dropout: 0.5
+  
+  # BERT Models
+  bert:
+    sudabert:
+      name: "SudaBERT"
+      model_name: "Enigma-for-AI/bert-base-sudabert"
+      description: "Pre-trained on 7M Sudanese sentences"
+    
+    marbert:
+      name: "MARBERT"
+      model_name: "UBC-NLP/MARBERT"
+      description: "Pre-trained on Arabic dialects"
+    
+    camelbert:
+      name: "CAMeLBERT-DA"
+      model_name: "CAMeL-Lab/bert-base-arabic-camelbert-da"
+      description: "Dialect Arabic BERT"
+    
+    arabert:
+      name: "AraBERT-v2"
+      model_name: "aubmindlab/bert-base-arabertv02"
+      description: "General Arabic BERT"
+
+# Training settings
+training:
+  # General
+  seed: 42
+  deterministic: true
+  
+  # ML training
+  ml:
+    cv_folds: 5
+    
+  # DL training
+  dl:
+    batch_size: 64
+    epochs: 50
+    learning_rate: 0.001
+    optimizer: "adam"
+    scheduler: "reduce_on_plateau"
+    patience: 5
+    min_lr: 1e-6
+    gradient_clip: 1.0
+  
+  # BERT training
+  bert:
+    batch_size: 16
+    epochs: 5
+    learning_rate: 2e-5
+    warmup_ratio: 0.1
+    weight_decay: 0.01
+    max_length: 128
+    gradient_accumulation_steps: 2
+    fp16: true
+    early_stopping_patience: 3
+    
+  # SudaBERT continue pre-training
+  sudabert_pretraining:
+    batch_size: 32
+    epochs: 3
+    learning_rate: 1e-5  # Lower for continue pretraining
+    mlm_probability: 0.15
+    max_length: 128
+
+# Evaluation settings
+evaluation:
+  metrics:
+    - accuracy
+    - macro_f1
+    - weighted_f1
+    - per_class_f1
+    - confusion_matrix
+  
+  sudan_specific:
+    - sudan_precision
+    - sudan_recall
+    - sudan_f1
+  
+  statistical_tests:
+    - mcnemar
+    - bootstrap_ci
+    - wilcoxon
+
+# Explainability settings
+explainability:
+  attention:
+    enabled: true
+    save_visualizations: true
+    
+  shap:
+    enabled: true
+    n_samples: 100
+    
+  lime:
+    enabled: true
+    n_samples: 50
+
+# Logging settings
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  file: "experiment.log"
+  tensorboard: true
+  wandb:
+    enabled: false  # Set to true if you want to use W&B
+    project: "sudanese-dialect"
+
+# Experiment schedule
+# Maps experiments to GPUs for parallel execution
+experiment_schedule:
+  gpu_0:
+    - ml_baselines_qadi
+    - bert_marbert_qadi
+    - bert_sudabert_qadi
+    - bert_sudabert_enhanced
+  
+  gpu_1:
+    - ml_baselines_nadi
+    - bert_arabert_qadi
+    - bert_camelbert_qadi
+    - dl_models_qadi

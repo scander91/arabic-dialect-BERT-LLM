@@ -1,0 +1,29 @@
+{
+  "dataset": "baseline",
+  "train_samples": 237823,
+  "test_samples": 3303,
+  "num_classes": 18,
+  "models": [
+    {
+      "name": "arabert",
+      "accuracy": 0.6106569785043899,
+      "f1_macro": 0.6073494751906369,
+      "f1_SD": 0.7569230769230769,
+      "train_time_minutes": 64.17666195
+    },
+    {
+      "name": "sudabert",
+      "accuracy": 0.6418407508325764,
+      "f1_macro": 0.640353203409267,
+      "f1_SD": 0.8022598870056498,
+      "train_time_minutes": 64.32196558333334
+    },
+    {
+      "name": "sudabert-v2",
+      "accuracy": 0.6366939146230699,
+      "f1_macro": 0.6344263799888082,
+      "f1_SD": 0.8160919540229885,
+      "train_time_minutes": 64.32511536666667
+    }
+  ]
+}

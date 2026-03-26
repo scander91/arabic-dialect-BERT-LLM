@@ -1,0 +1,54 @@
+{
+  "model_name": "bloomz-7b",
+  "model_path": "bigscience/bloomz-7b1",
+  "method": "few-shot",
+  "num_examples": 6,
+  "eval_time_seconds": 650.461409,
+  "eval_time_minutes": 10.841023483333334,
+  "test_samples": 5236,
+  "parse_failures": 915,
+  "parse_rate": 82.5248281130634,
+  "metrics": {
+    "accuracy": 0.5049656226126814,
+    "f1_macro": 0.3516774483867547,
+    "f1_ARA": 0.6669236700077101,
+    "f1_SD": 0.036431226765799254
+  },
+  "classification_report": {
+    "ARA": {
+      "precision": 0.5025174283501161,
+      "recall": 0.9912146676852559,
+      "f1-score": 0.6669236700077101,
+      "support": 2618.0
+    },
+    "SD": {
+      "precision": 0.6805555555555556,
+      "recall": 0.01871657754010695,
+      "f1-score": 0.036431226765799254,
+      "support": 2618.0
+    },
+    "accuracy": 0.5049656226126814,
+    "macro avg": {
+      "precision": 0.5915364919528359,
+      "recall": 0.5049656226126814,
+      "f1-score": 0.3516774483867547,
+      "support": 5236.0
+    },
+    "weighted avg": {
+      "precision": 0.5915364919528359,
+      "recall": 0.5049656226126814,
+      "f1-score": 0.3516774483867547,
+      "support": 5236.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      2595,
+      23
+    ],
+    [
+      2569,
+      49
+    ]
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "model_name": "qwen2.5-7b",
+  "model_path": "Qwen/Qwen2.5-7B-Instruct",
+  "method": "few-shot",
+  "num_examples": 6,
+  "eval_time_seconds": 1350.078604,
+  "eval_time_minutes": 22.50131006666667,
+  "test_samples": 5236,
+  "parse_failures": 2,
+  "parse_rate": 99.96180290297937,
+  "metrics": {
+    "accuracy": 0.4514896867838044,
+    "f1_macro": 0.40674294610841183,
+    "f1_ARA": 0.5696733593047647,
+    "f1_SD": 0.24381253291205898
+  },
+  "classification_report": {
+    "ARA": {
+      "precision": 0.46868836291913213,
+      "recall": 0.7261268143621085,
+      "f1-score": 0.5696733593047647,
+      "support": 2618.0
+    },
+    "SD": {
+      "precision": 0.3923728813559322,
+      "recall": 0.1768525592055004,
+      "f1-score": 0.24381253291205898,
+      "support": 2618.0
+    },
+    "accuracy": 0.4514896867838044,
+    "macro avg": {
+      "precision": 0.4305306221375321,
+      "recall": 0.4514896867838044,
+      "f1-score": 0.40674294610841183,
+      "support": 5236.0
+    },
+    "weighted avg": {
+      "precision": 0.4305306221375322,
+      "recall": 0.4514896867838044,
+      "f1-score": 0.4067429461084118,
+      "support": 5236.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      1901,
+      717
+    ],
+    [
+      2155,
+      463
+    ]
+  ]
+}

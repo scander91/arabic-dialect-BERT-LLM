@@ -1,0 +1,170 @@
+[
+  {
+    "model_name": "mistral-7b",
+    "model_path": "mistralai/Mistral-7B-Instruct-v0.3",
+    "method": "zero-shot",
+    "timestamp": "2026-01-20T17:56:39.675339",
+    "status": "error",
+    "error": "Descriptors cannot be created directly.\nIf this call came from a _pb2.py file, your generated code is out of date and must be regenerated with protoc >= 3.19.0.\nIf you cannot immediately regenerate your protos, some other possible workarounds are:\n 1. Downgrade the protobuf package to 3.20.x or lower.\n 2. Set PROTOCOL_BUFFERS_PYTHON_IMPLEMENTATION=python (but this will use pure-Python parsing and will be much slower).\n\nMore information: https://developers.google.com/protocol-buffers/docs/news/2022-05-06#python-updates",
+    "traceback": "Traceback (most recent call last):\n  File \"/home/macierz/mohabdal/sudanese_dialect_project/scripts/bert_llm_experiments/02_llm_sentiment.py\", line 159, in evaluate_llm\n    tokenizer = AutoTokenizer.from_pretrained(model_path, trust_remote_code=True)\n  File \"/home/macierz/mohabdal/sudanese_dialect_project/venv/lib/python3.10/site-packages/transformers/models/auto/tokenization_auto.py\", line 1156, in from_pretrained\n    return tokenizer_class.from_pretrained(pretrained_model_name_or_path, *inputs, **kwargs)\n  File \"/home/macierz/mohabdal/sudanese_dialect_project/venv/lib/python3.10/site-packages/transformers/tokenization_utils_base.py\", line 2113, in from_pretrained\n    return cls._from_pretrained(\n  File \"/home/macierz/mohabdal/sudanese_dialect_project/venv/lib/python3.10/site-packages/transformers/tokenization_utils_base.py\", line 2359, in _from_pretrained\n    tokenizer = cls(*init_inputs, **init_kwargs)\n  File \"/home/macierz/mohabdal/sudanese_dialect_project/venv/lib/python3.10/site-packages/transformers/models/llama/tokenization_llama_fast.py\", line 154, in __init__\n    super().__init__(\n  File \"/home/macierz/mohabdal/sudanese_dialect_project/venv/lib/python3.10/site-packages/transformers/tokenization_utils_fast.py\", line 133, in __init__\n    slow_tokenizer = self.slow_tokenizer_class(*args, **kwargs)\n  File \"/home/macierz/mohabdal/sudanese_dialect_project/venv/lib/python3.10/site-packages/transformers/models/llama/tokenization_llama.py\", line 171, in __init__\n    self.sp_model = self.get_spm_processor(kwargs.pop(\"from_slow\", False))\n  File \"/home/macierz/mohabdal/sudanese_dialect_project/venv/lib/python3.10/site-packages/transformers/models/llama/tokenization_llama.py\", line 203, in get_spm_processor\n    model_pb2 = import_protobuf(f\"The new behaviour of {self.__class__.__name__} (with `self.legacy = False`)\")\n  File \"/home/macierz/mohabdal/sudanese_dialect_project/venv/lib/python3.10/site-packages/transformers/convert_slow_tokenizer.py\", line 39, in import_protobuf\n    from sentencepiece import sentencepiece_model_pb2\n  File \"/home/macierz/mohabdal/sudanese_dialect_project/venv/lib/python3.10/site-packages/sentencepiece/sentencepiece_model_pb2.py\", line 34, in <module>\n    _descriptor.EnumValueDescriptor(\n  File \"/home/macierz/mohabdal/sudanese_dialect_project/venv/lib/python3.10/site-packages/google/protobuf/descriptor.py\", line 1038, in __new__\n    _message.Message._CheckCalledFromGeneratedFile()\nTypeError: Descriptors cannot be created directly.\nIf this call came from a _pb2.py file, your generated code is out of date and must be regenerated with protoc >= 3.19.0.\nIf you cannot immediately regenerate your protos, some other possible workarounds are:\n 1. Downgrade the protobuf package to 3.20.x or lower.\n 2. Set PROTOCOL_BUFFERS_PYTHON_IMPLEMENTATION=python (but this will use pure-Python parsing and will be much slower).\n\nMore information: https://developers.google.com/protocol-buffers/docs/news/2022-05-06#python-updates\n"
+  },
+  {
+    "model_name": "mistral-7b",
+    "model_path": "mistralai/Mistral-7B-Instruct-v0.3",
+    "method": "few-shot",
+    "timestamp": "2026-01-20T17:56:42.777380",
+    "status": "error",
+    "error": "Couldn't build proto file into descriptor pool: duplicate file name sentencepiece_model.proto",
+    "traceback": "Traceback (most recent call last):\n  File \"/home/macierz/mohabdal/sudanese_dialect_project/scripts/bert_llm_experiments/02_llm_sentiment.py\", line 159, in evaluate_llm\n    tokenizer = AutoTokenizer.from_pretrained(model_path, trust_remote_code=True)\n  File \"/home/macierz/mohabdal/sudanese_dialect_project/venv/lib/python3.10/site-packages/transformers/models/auto/tokenization_auto.py\", line 1156, in from_pretrained\n    return tokenizer_class.from_pretrained(pretrained_model_name_or_path, *inputs, **kwargs)\n  File \"/home/macierz/mohabdal/sudanese_dialect_project/venv/lib/python3.10/site-packages/transformers/tokenization_utils_base.py\", line 2113, in from_pretrained\n    return cls._from_pretrained(\n  File \"/home/macierz/mohabdal/sudanese_dialect_project/venv/lib/python3.10/site-packages/transformers/tokenization_utils_base.py\", line 2359, in _from_pretrained\n    tokenizer = cls(*init_inputs, **init_kwargs)\n  File \"/home/macierz/mohabdal/sudanese_dialect_project/venv/lib/python3.10/site-packages/transformers/models/llama/tokenization_llama_fast.py\", line 154, in __init__\n    super().__init__(\n  File \"/home/macierz/mohabdal/sudanese_dialect_project/venv/lib/python3.10/site-packages/transformers/tokenization_utils_fast.py\", line 133, in __init__\n    slow_tokenizer = self.slow_tokenizer_class(*args, **kwargs)\n  File \"/home/macierz/mohabdal/sudanese_dialect_project/venv/lib/python3.10/site-packages/transformers/models/llama/tokenization_llama.py\", line 171, in __init__\n    self.sp_model = self.get_spm_processor(kwargs.pop(\"from_slow\", False))\n  File \"/home/macierz/mohabdal/sudanese_dialect_project/venv/lib/python3.10/site-packages/transformers/models/llama/tokenization_llama.py\", line 203, in get_spm_processor\n    model_pb2 = import_protobuf(f\"The new behaviour of {self.__class__.__name__} (with `self.legacy = False`)\")\n  File \"/home/macierz/mohabdal/sudanese_dialect_project/venv/lib/python3.10/site-packages/transformers/convert_slow_tokenizer.py\", line 39, in import_protobuf\n    from sentencepiece import sentencepiece_model_pb2\n  File \"/home/macierz/mohabdal/sudanese_dialect_project/venv/lib/python3.10/site-packages/sentencepiece/sentencepiece_model_pb2.py\", line 16, in <module>\n    DESCRIPTOR = _descriptor.FileDescriptor(\n  File \"/home/macierz/mohabdal/sudanese_dialect_project/venv/lib/python3.10/site-packages/google/protobuf/descriptor.py\", line 1390, in __new__\n    return _message.default_pool.AddSerializedFile(serialized_pb)\nTypeError: Couldn't build proto file into descriptor pool: duplicate file name sentencepiece_model.proto\n"
+  },
+  {
+    "model_name": "qwen2.5-7b",
+    "model_path": "Qwen/Qwen2.5-7B-Instruct",
+    "method": "zero-shot",
+    "timestamp": "2026-01-20T17:56:43.257308",
+    "accuracy": 0.6192703461178671,
+    "macro_f1": 0.5081446123021699,
+    "weighted_f1": 0.6487477407487063,
+    "f1_negative": 0.7591240875912408,
+    "f1_objective": 0.3042505592841163,
+    "f1_positive": 0.46105919003115264,
+    "parse_failures": 0,
+    "parse_rate": 1.0,
+    "total_samples": 1069,
+    "confusion_matrix": [
+      [
+        520,
+        176,
+        55
+      ],
+      [
+        58,
+        68,
+        22
+      ],
+      [
+        41,
+        55,
+        74
+      ]
+    ],
+    "classification_report": {
+      "NEGATIVE": {
+        "precision": 0.840064620355412,
+        "recall": 0.6924101198402131,
+        "f1-score": 0.7591240875912408,
+        "support": 751.0
+      },
+      "OBJECTIVE": {
+        "precision": 0.22742474916387959,
+        "recall": 0.4594594594594595,
+        "f1-score": 0.3042505592841163,
+        "support": 148.0
+      },
+      "POSITIVE": {
+        "precision": 0.4900662251655629,
+        "recall": 0.43529411764705883,
+        "f1-score": 0.46105919003115264,
+        "support": 170.0
+      },
+      "accuracy": 0.6192703461178671,
+      "macro avg": {
+        "precision": 0.5191851982282848,
+        "recall": 0.5290545656489104,
+        "f1-score": 0.5081446123021699,
+        "support": 1069.0
+      },
+      "weighted avg": {
+        "precision": 0.6995871384857945,
+        "recall": 0.6192703461178671,
+        "f1-score": 0.6487477407487063,
+        "support": 1069.0
+      }
+    },
+    "status": "success"
+  },
+  {
+    "model_name": "qwen2.5-7b",
+    "model_path": "Qwen/Qwen2.5-7B-Instruct",
+    "method": "few-shot",
+    "timestamp": "2026-01-20T18:20:53.491955",
+    "accuracy": 0.6258185219831618,
+    "macro_f1": 0.5105589762213433,
+    "weighted_f1": 0.6457999470942835,
+    "f1_negative": 0.750375939849624,
+    "f1_objective": 0.2724252491694352,
+    "f1_positive": 0.5088757396449705,
+    "parse_failures": 0,
+    "parse_rate": 1.0,
+    "total_samples": 1069,
+    "confusion_matrix": [
+      [
+        499,
+        97,
+        155
+      ],
+      [
+        54,
+        41,
+        53
+      ],
+      [
+        26,
+        15,
+        129
+      ]
+    ],
+    "classification_report": {
+      "NEGATIVE": {
+        "precision": 0.8618307426597582,
+        "recall": 0.6644474034620506,
+        "f1-score": 0.750375939849624,
+        "support": 751.0
+      },
+      "OBJECTIVE": {
+        "precision": 0.2679738562091503,
+        "recall": 0.27702702702702703,
+        "f1-score": 0.2724252491694352,
+        "support": 148.0
+      },
+      "POSITIVE": {
+        "precision": 0.3827893175074184,
+        "recall": 0.7588235294117647,
+        "f1-score": 0.5088757396449705,
+        "support": 170.0
+      },
+      "accuracy": 0.6258185219831618,
+      "macro avg": {
+        "precision": 0.5041979721254423,
+        "recall": 0.5667659866336141,
+        "f1-score": 0.5105589762213433,
+        "support": 1069.0
+      },
+      "weighted avg": {
+        "precision": 0.7034323689735209,
+        "recall": 0.6258185219831618,
+        "f1-score": 0.6457999470942835,
+        "support": 1069.0
+      }
+    },
+    "status": "success"
+  },
+  {
+    "model_name": "jais-7b",
+    "model_path": "inceptionai/jais-family-7b-chat",
+    "method": "zero-shot",
+    "timestamp": "2026-01-20T18:38:05.033086",
+    "status": "error",
+    "error": "inceptionai/jais-family-7b-chat is not a local folder and is not a valid model identifier listed on 'https://huggingface.co/models'\nIf this is a private repository, make sure to pass a token having permission to this repo either by logging in with `hf auth login` or by passing `token=<your_token>`",
+    "traceback": "Traceback (most recent call last):\n  File \"/home/macierz/mohabdal/sudanese_dialect_project/venv/lib/python3.10/site-packages/huggingface_hub/utils/_http.py\", line 402, in hf_raise_for_status\n    response.raise_for_status()\n  File \"/home/macierz/mohabdal/sudanese_dialect_project/venv/lib/python3.10/site-packages/requests/models.py\", line 1026, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 404 Client Error: Not Found for url: https://huggingface.co/inceptionai/jais-family-7b-chat/resolve/main/tokenizer_config.json\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/home/macierz/mohabdal/sudanese_dialect_project/venv/lib/python3.10/site-packages/transformers/utils/hub.py\", line 479, in cached_files\n    hf_hub_download(\n  File \"/home/macierz/mohabdal/sudanese_dialect_project/venv/lib/python3.10/site-packages/huggingface_hub/utils/_validators.py\", line 114, in _inner_fn\n    return fn(*args, **kwargs)\n  File \"/home/macierz/mohabdal/sudanese_dialect_project/venv/lib/python3.10/site-packages/huggingface_hub/file_download.py\", line 1007, in hf_hub_download\n    return _hf_hub_download_to_cache_dir(\n  File \"/home/macierz/mohabdal/sudanese_dialect_project/venv/lib/python3.10/site-packages/huggingface_hub/file_download.py\", line 1114, in _hf_hub_download_to_cache_dir\n    _raise_on_head_call_error(head_call_error, force_download, local_files_only)\n  File \"/home/macierz/mohabdal/sudanese_dialect_project/venv/lib/python3.10/site-packages/huggingface_hub/file_download.py\", line 1655, in _raise_on_head_call_error\n    raise head_call_error\n  File \"/home/macierz/mohabdal/sudanese_dialect_project/venv/lib/python3.10/site-packages/huggingface_hub/file_download.py\", line 1543, in _get_metadata_or_catch_error\n    metadata = get_hf_file_metadata(\n  File \"/home/macierz/mohabdal/sudanese_dialect_project/venv/lib/python3.10/site-packages/huggingface_hub/utils/_validators.py\", line 114, in _inner_fn\n    return fn(*args, **kwargs)\n  File \"/home/macierz/mohabdal/sudanese_dialect_project/venv/lib/python3.10/site-packages/huggingface_hub/file_download.py\", line 1460, in get_hf_file_metadata\n    r = _request_wrapper(\n  File \"/home/macierz/mohabdal/sudanese_dialect_project/venv/lib/python3.10/site-packages/huggingface_hub/file_download.py\", line 283, in _request_wrapper\n    response = _request_wrapper(\n  File \"/home/macierz/mohabdal/sudanese_dialect_project/venv/lib/python3.10/site-packages/huggingface_hub/file_download.py\", line 307, in _request_wrapper\n    hf_raise_for_status(response)\n  File \"/home/macierz/mohabdal/sudanese_dialect_project/venv/lib/python3.10/site-packages/huggingface_hub/utils/_http.py\", line 452, in hf_raise_for_status\n    raise _format(RepositoryNotFoundError, message, response) from e\nhuggingface_hub.errors.RepositoryNotFoundError: 404 Client Error. (Request ID: Root=1-696fcb8f-62b0da767d265f255f22faff;134e5c8d-2177-4849-9aa3-34771c94749d)\n\nRepository Not Found for url: https://huggingface.co/inceptionai/jais-family-7b-chat/resolve/main/tokenizer_config.json.\nPlease make sure you specified the correct `repo_id` and `repo_type`.\nIf you are trying to access a private or gated repo, make sure you are authenticated. For more details, see https://huggingface.co/docs/huggingface_hub/authentication\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/home/macierz/mohabdal/sudanese_dialect_project/scripts/bert_llm_experiments/02_llm_sentiment.py\", line 159, in evaluate_llm\n    tokenizer = AutoTokenizer.from_pretrained(model_path, trust_remote_code=True)\n  File \"/home/macierz/mohabdal/sudanese_dialect_project/venv/lib/python3.10/site-packages/transformers/models/auto/tokenization_auto.py\", line 1089, in from_pretrained\n    tokenizer_config = get_tokenizer_config(pretrained_model_name_or_path, **kwargs)\n  File \"/home/macierz/mohabdal/sudanese_dialect_project/venv/lib/python3.10/site-packages/transformers/models/auto/tokenization_auto.py\", line 921, in get_tokenizer_config\n    resolved_config_file = cached_file(\n  File \"/home/macierz/mohabdal/sudanese_dialect_project/venv/lib/python3.10/site-packages/transformers/utils/hub.py\", line 322, in cached_file\n    file = cached_files(path_or_repo_id=path_or_repo_id, filenames=[filename], **kwargs)\n  File \"/home/macierz/mohabdal/sudanese_dialect_project/venv/lib/python3.10/site-packages/transformers/utils/hub.py\", line 511, in cached_files\n    raise OSError(\nOSError: inceptionai/jais-family-7b-chat is not a local folder and is not a valid model identifier listed on 'https://huggingface.co/models'\nIf this is a private repository, make sure to pass a token having permission to this repo either by logging in with `hf auth login` or by passing `token=<your_token>`\n"
+  },
+  {
+    "model_name": "jais-7b",
+    "model_path": "inceptionai/jais-family-7b-chat",
+    "method": "few-shot",
+    "timestamp": "2026-01-20T18:38:07.681601",
+    "status": "error",
+    "error": "inceptionai/jais-family-7b-chat is not a local folder and is not a valid model identifier listed on 'https://huggingface.co/models'\nIf this is a private repository, make sure to pass a token having permission to this repo either by logging in with `hf auth login` or by passing `token=<your_token>`",
+    "traceback": "Traceback (most recent call last):\n  File \"/home/macierz/mohabdal/sudanese_dialect_project/venv/lib/python3.10/site-packages/huggingface_hub/utils/_http.py\", line 402, in hf_raise_for_status\n    response.raise_for_status()\n  File \"/home/macierz/mohabdal/sudanese_dialect_project/venv/lib/python3.10/site-packages/requests/models.py\", line 1026, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 404 Client Error: Not Found for url: https://huggingface.co/inceptionai/jais-family-7b-chat/resolve/main/tokenizer_config.json\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/home/macierz/mohabdal/sudanese_dialect_project/venv/lib/python3.10/site-packages/transformers/utils/hub.py\", line 479, in cached_files\n    hf_hub_download(\n  File \"/home/macierz/mohabdal/sudanese_dialect_project/venv/lib/python3.10/site-packages/huggingface_hub/utils/_validators.py\", line 114, in _inner_fn\n    return fn(*args, **kwargs)\n  File \"/home/macierz/mohabdal/sudanese_dialect_project/venv/lib/python3.10/site-packages/huggingface_hub/file_download.py\", line 1007, in hf_hub_download\n    return _hf_hub_download_to_cache_dir(\n  File \"/home/macierz/mohabdal/sudanese_dialect_project/venv/lib/python3.10/site-packages/huggingface_hub/file_download.py\", line 1114, in _hf_hub_download_to_cache_dir\n    _raise_on_head_call_error(head_call_error, force_download, local_files_only)\n  File \"/home/macierz/mohabdal/sudanese_dialect_project/venv/lib/python3.10/site-packages/huggingface_hub/file_download.py\", line 1655, in _raise_on_head_call_error\n    raise head_call_error\n  File \"/home/macierz/mohabdal/sudanese_dialect_project/venv/lib/python3.10/site-packages/huggingface_hub/file_download.py\", line 1543, in _get_metadata_or_catch_error\n    metadata = get_hf_file_metadata(\n  File \"/home/macierz/mohabdal/sudanese_dialect_project/venv/lib/python3.10/site-packages/huggingface_hub/utils/_validators.py\", line 114, in _inner_fn\n    return fn(*args, **kwargs)\n  File \"/home/macierz/mohabdal/sudanese_dialect_project/venv/lib/python3.10/site-packages/huggingface_hub/file_download.py\", line 1460, in get_hf_file_metadata\n    r = _request_wrapper(\n  File \"/home/macierz/mohabdal/sudanese_dialect_project/venv/lib/python3.10/site-packages/huggingface_hub/file_download.py\", line 283, in _request_wrapper\n    response = _request_wrapper(\n  File \"/home/macierz/mohabdal/sudanese_dialect_project/venv/lib/python3.10/site-packages/huggingface_hub/file_download.py\", line 307, in _request_wrapper\n    hf_raise_for_status(response)\n  File \"/home/macierz/mohabdal/sudanese_dialect_project/venv/lib/python3.10/site-packages/huggingface_hub/utils/_http.py\", line 452, in hf_raise_for_status\n    raise _format(RepositoryNotFoundError, message, response) from e\nhuggingface_hub.errors.RepositoryNotFoundError: 404 Client Error. (Request ID: Root=1-696fcb8f-5510b987040243b9528eb496;f7bf3d79-52ab-4e15-b280-b9f887338fde)\n\nRepository Not Found for url: https://huggingface.co/inceptionai/jais-family-7b-chat/resolve/main/tokenizer_config.json.\nPlease make sure you specified the correct `repo_id` and `repo_type`.\nIf you are trying to access a private or gated repo, make sure you are authenticated. For more details, see https://huggingface.co/docs/huggingface_hub/authentication\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/home/macierz/mohabdal/sudanese_dialect_project/scripts/bert_llm_experiments/02_llm_sentiment.py\", line 159, in evaluate_llm\n    tokenizer = AutoTokenizer.from_pretrained(model_path, trust_remote_code=True)\n  File \"/home/macierz/mohabdal/sudanese_dialect_project/venv/lib/python3.10/site-packages/transformers/models/auto/tokenization_auto.py\", line 1089, in from_pretrained\n    tokenizer_config = get_tokenizer_config(pretrained_model_name_or_path, **kwargs)\n  File \"/home/macierz/mohabdal/sudanese_dialect_project/venv/lib/python3.10/site-packages/transformers/models/auto/tokenization_auto.py\", line 921, in get_tokenizer_config\n    resolved_config_file = cached_file(\n  File \"/home/macierz/mohabdal/sudanese_dialect_project/venv/lib/python3.10/site-packages/transformers/utils/hub.py\", line 322, in cached_file\n    file = cached_files(path_or_repo_id=path_or_repo_id, filenames=[filename], **kwargs)\n  File \"/home/macierz/mohabdal/sudanese_dialect_project/venv/lib/python3.10/site-packages/transformers/utils/hub.py\", line 511, in cached_files\n    raise OSError(\nOSError: inceptionai/jais-family-7b-chat is not a local folder and is not a valid model identifier listed on 'https://huggingface.co/models'\nIf this is a private repository, make sure to pass a token having permission to this repo either by logging in with `hf auth login` or by passing `token=<your_token>`\n"
+  }
+]

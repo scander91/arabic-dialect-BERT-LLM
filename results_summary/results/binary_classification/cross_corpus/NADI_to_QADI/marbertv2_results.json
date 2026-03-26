@@ -1,0 +1,52 @@
+{
+  "model_name": "marbertv2",
+  "train_dataset": "NADI",
+  "test_dataset": "QADI",
+  "eval_time_seconds": 36.503684,
+  "test_samples": 5236,
+  "metrics": {
+    "accuracy": 0.9230328495034378,
+    "f1_macro": 0.9228199517111715,
+    "f1_ARA": 0.9268735256759209,
+    "f1_SD": 0.9187663777464221,
+    "precision_macro": 0.9277525969273412,
+    "recall_macro": 0.9230328495034377,
+    "confusion_matrix": [
+      [
+        2554,
+        64
+      ],
+      [
+        339,
+        2279
+      ]
+    ],
+    "classification_report": {
+      "ARA": {
+        "precision": 0.8828206014517802,
+        "recall": 0.975553857906799,
+        "f1-score": 0.9268735256759209,
+        "support": 2618.0
+      },
+      "SD": {
+        "precision": 0.9726845924029023,
+        "recall": 0.8705118411000764,
+        "f1-score": 0.9187663777464221,
+        "support": 2618.0
+      },
+      "accuracy": 0.9230328495034378,
+      "macro avg": {
+        "precision": 0.9277525969273412,
+        "recall": 0.9230328495034377,
+        "f1-score": 0.9228199517111715,
+        "support": 5236.0
+      },
+      "weighted avg": {
+        "precision": 0.9277525969273412,
+        "recall": 0.9230328495034378,
+        "f1-score": 0.9228199517111716,
+        "support": 5236.0
+      }
+    }
+  }
+}

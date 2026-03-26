@@ -1,0 +1,33 @@
+# Core ML
+torch>=2.0.0
+transformers>=4.36.0
+datasets>=2.14.0
+accelerate>=0.24.0
+peft>=0.7.0
+
+# Quantization for LLMs
+bitsandbytes>=0.41.0
+
+# Metrics & Evaluation
+scikit-learn>=1.3.0
+numpy>=1.24.0
+pandas>=2.0.0
+
+# Arabic NLP
+arabic-reshaper>=3.0.0
+python-bidi>=0.4.2
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Utilities
+tqdm>=4.65.0
+pyyaml>=6.0
+jsonlines>=3.1.0
+
+# Sentence Transformers (for similarity analysis)
+sentence-transformers>=2.2.0
+
+# Topic modeling (optional)
+gensim>=4.3.0

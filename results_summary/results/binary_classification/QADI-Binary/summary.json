@@ -1,0 +1,73 @@
+{
+  "dataset": "QADI-Binary",
+  "train_samples": 115396,
+  "test_samples": 5236,
+  "train_distribution": {
+    "SD": 57698,
+    "ARA": 57698
+  },
+  "test_distribution": {
+    "SD": 2618,
+    "ARA": 2618
+  },
+  "config": {
+    "max_length": 128,
+    "batch_size": 32,
+    "learning_rate": 2e-05,
+    "num_epochs": 5,
+    "warmup_ratio": 0.1,
+    "weight_decay": 0.01,
+    "early_stopping_patience": 2,
+    "fp16": true
+  },
+  "models": [
+    {
+      "name": "marbert",
+      "accuracy": 0.9440412528647822,
+      "f1_macro": 0.9440395362295368,
+      "f1_SD": 0.944349477682811,
+      "f1_ARA": 0.9437295947762627,
+      "train_time_minutes": 15.691213666666666
+    },
+    {
+      "name": "marbertv2",
+      "accuracy": 0.9520626432391138,
+      "f1_macro": 0.9520624316652122,
+      "f1_SD": 0.9519617224880382,
+      "f1_ARA": 0.9521631408423862,
+      "train_time_minutes": 20.586561316666668
+    },
+    {
+      "name": "camelbert-da",
+      "accuracy": 0.9467150496562261,
+      "f1_macro": 0.9467078165655703,
+      "f1_SD": 0.9473286766094016,
+      "f1_ARA": 0.9460869565217391,
+      "train_time_minutes": 24.263142233333333
+    },
+    {
+      "name": "arabert",
+      "accuracy": 0.9451871657754011,
+      "f1_macro": 0.9451865879649352,
+      "f1_SD": 0.9450086223414447,
+      "f1_ARA": 0.9453645535884256,
+      "train_time_minutes": 24.85326888333333
+    },
+    {
+      "name": "sudabert",
+      "accuracy": 0.9333460656990069,
+      "f1_macro": 0.9333160970135979,
+      "f1_SD": 0.9347297550028053,
+      "f1_ARA": 0.9319024390243903,
+      "train_time_minutes": 14.782121283333334
+    },
+    {
+      "name": "sudabert-v2",
+      "accuracy": 0.9274255156608098,
+      "f1_macro": 0.9273626806094338,
+      "f1_SD": 0.9294990723562152,
+      "f1_ARA": 0.9252262888626525,
+      "train_time_minutes": 15.0485185
+    }
+  ]
+}

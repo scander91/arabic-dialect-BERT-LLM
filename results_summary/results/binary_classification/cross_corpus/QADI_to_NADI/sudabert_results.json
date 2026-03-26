@@ -1,0 +1,52 @@
+{
+  "model_name": "sudabert",
+  "train_dataset": "QADI",
+  "test_dataset": "NADI",
+  "eval_time_seconds": 2.10616,
+  "test_samples": 320,
+  "metrics": {
+    "accuracy": 0.75,
+    "f1_macro": 0.7374358974358974,
+    "f1_ARA": 0.68,
+    "f1_SD": 0.7948717948717948,
+    "precision_macro": 0.8091787439613527,
+    "recall_macro": 0.75,
+    "confusion_matrix": [
+      [
+        85,
+        75
+      ],
+      [
+        5,
+        155
+      ]
+    ],
+    "classification_report": {
+      "ARA": {
+        "precision": 0.9444444444444444,
+        "recall": 0.53125,
+        "f1-score": 0.68,
+        "support": 160.0
+      },
+      "SD": {
+        "precision": 0.6739130434782609,
+        "recall": 0.96875,
+        "f1-score": 0.7948717948717948,
+        "support": 160.0
+      },
+      "accuracy": 0.75,
+      "macro avg": {
+        "precision": 0.8091787439613527,
+        "recall": 0.75,
+        "f1-score": 0.7374358974358974,
+        "support": 320.0
+      },
+      "weighted avg": {
+        "precision": 0.8091787439613526,
+        "recall": 0.75,
+        "f1-score": 0.7374358974358974,
+        "support": 320.0
+      }
+    }
+  }
+}

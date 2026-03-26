@@ -1,0 +1,16 @@
+{
+  "model_name": "arabert",
+  "model_path": "aubmindlab/bert-base-arabertv02",
+  "accuracy": 0.7857811038353602,
+  "macro_f1": 0.616701888609195,
+  "train_samples": 4276,
+  "test_samples": 1069,
+  "config": {
+    "epochs": 3,
+    "learning_rate": 2e-05,
+    "batch_size": 16,
+    "max_length": 128
+  },
+  "classification_report": "              precision    recall  f1-score   support\n\n    NEGATIVE       0.83      0.94      0.88       751\n    POSITIVE       0.68      0.57      0.62       170\n   OBJECTIVE       0.49      0.27      0.35       148\n\n    accuracy                           0.79      1069\n   macro avg       0.67      0.59      0.62      1069\nweighted avg       0.76      0.79      0.77      1069\n",
+  "timestamp": "2026-01-18T16:15:20.274135"
+}

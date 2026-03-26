@@ -1,0 +1,60 @@
+{
+  "total_experiments": 6,
+  "completed_at": "2026-01-16T10:54:47.459839",
+  "results": [
+    {
+      "experiment": "svm_QADI-Original_no_weight",
+      "model": "svm",
+      "balanced": false,
+      "test_accuracy": 0.4553240079931487,
+      "test_macro_f1": 0.44023379152173076,
+      "sudan_f1": 0.6537216828478964,
+      "train_time": 86.60837817192078
+    },
+    {
+      "experiment": "svm_QADI-Original_balanced",
+      "model": "svm",
+      "balanced": true,
+      "test_accuracy": 0.4901512988866686,
+      "test_macro_f1": 0.47014214297474477,
+      "sudan_f1": 0.6535626535626536,
+      "train_time": 101.9624981880188
+    },
+    {
+      "experiment": "logistic_regression_QADI-Original_no_weight",
+      "model": "logistic_regression",
+      "balanced": false,
+      "test_accuracy": 0.4196403083071653,
+      "test_macro_f1": 0.40560421119846335,
+      "sudan_f1": 0.607773851590106,
+      "train_time": 341.0482566356659
+    },
+    {
+      "experiment": "logistic_regression_QADI-Original_balanced",
+      "model": "logistic_regression",
+      "balanced": true,
+      "test_accuracy": 0.47530687981729947,
+      "test_macro_f1": 0.45799535519893747,
+      "sudan_f1": 0.6633663366336633,
+      "train_time": 267.4175682067871
+    },
+    {
+      "experiment": "naive_bayes_QADI-Original_no_weight",
+      "model": "naive_bayes",
+      "balanced": false,
+      "test_accuracy": 0.28718241507279474,
+      "test_macro_f1": 0.2635331542802846,
+      "sudan_f1": 0.21800947867298576,
+      "train_time": 18.47300887107849
+    },
+    {
+      "experiment": "naive_bayes_QADI-Original_balanced",
+      "model": "naive_bayes",
+      "balanced": true,
+      "test_accuracy": 0.42877533542677704,
+      "test_macro_f1": 0.41509677789614163,
+      "sudan_f1": 0.615,
+      "train_time": 18.593648195266724
+    }
+  ]
+}

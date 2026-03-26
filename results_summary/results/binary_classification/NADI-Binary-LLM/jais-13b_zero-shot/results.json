@@ -1,0 +1,54 @@
+{
+  "model_name": "jais-13b",
+  "model_path": "inceptionai/jais-13b-chat",
+  "method": "zero-shot",
+  "num_examples": 0,
+  "eval_time_seconds": 107.425055,
+  "eval_time_minutes": 1.7904175833333333,
+  "test_samples": 320,
+  "parse_failures": 3,
+  "parse_rate": 99.0625,
+  "metrics": {
+    "accuracy": 0.509375,
+    "f1_macro": 0.3589792663476874,
+    "f1_ARA": 0.048484848484848485,
+    "f1_SD": 0.6694736842105263
+  },
+  "classification_report": {
+    "ARA": {
+      "precision": 0.8,
+      "recall": 0.025,
+      "f1-score": 0.048484848484848485,
+      "support": 160.0
+    },
+    "SD": {
+      "precision": 0.5047619047619047,
+      "recall": 0.99375,
+      "f1-score": 0.6694736842105263,
+      "support": 160.0
+    },
+    "accuracy": 0.509375,
+    "macro avg": {
+      "precision": 0.6523809523809524,
+      "recall": 0.509375,
+      "f1-score": 0.3589792663476874,
+      "support": 320.0
+    },
+    "weighted avg": {
+      "precision": 0.6523809523809524,
+      "recall": 0.509375,
+      "f1-score": 0.35897926634768745,
+      "support": 320.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      4,
+      156
+    ],
+    [
+      1,
+      159
+    ]
+  ]
+}

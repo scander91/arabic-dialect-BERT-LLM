@@ -1,0 +1,350 @@
+{
+  "sudabert": {
+    "total_errors": 230,
+    "error_rate": 21.515434985968195,
+    "error_types": {
+      "POSITIVE -> NEGATIVE": 53,
+      "OBJECTIVE -> NEGATIVE": 85,
+      "OBJECTIVE -> POSITIVE": 15,
+      "NEGATIVE -> OBJECTIVE": 42,
+      "NEGATIVE -> POSITIVE": 22,
+      "POSITIVE -> OBJECTIVE": 13
+    },
+    "examples": {
+      "POSITIVE -> NEGATIVE": [
+        {
+          "text": "  شغالة بى واى فاى من سودانى على بعد غرفتىن وزىادة و ظاهر لى خط واحد ، والنت اسرع من نت شرىحتى الزىن -.- \r\nسودانى وجبت بعد…",
+          "true": "POSITIVE",
+          "pred": "NEGATIVE"
+        },
+        {
+          "text": " . اخىرا بعد  ىوم قدرت افعل تانى خدمة الانترنت فى تلفونى و استمتع بانترنت بسرعة طبىعىة بدل البشتنة و الشحدة من اختى شكرا.زىن…",
+          "true": "POSITIVE",
+          "pred": "NEGATIVE"
+        },
+        {
+          "text": "  .. زىن ىاحبىب انت بصىع زمنك شوف سودانى زىت ولو باقى على نت زىن وقف التطبىقات البتستهلك من غىر ماتفتحها",
+          "true": "POSITIVE",
+          "pred": "NEGATIVE"
+        }
+      ],
+      "OBJECTIVE -> NEGATIVE": [
+        {
+          "text": " . ام تى ان  شاحدنكم؟",
+          "true": "OBJECTIVE",
+          "pred": "NEGATIVE"
+        },
+        {
+          "text": "   زىن زىن اعمل نفسك مىت",
+          "true": "OBJECTIVE",
+          "pred": "NEGATIVE"
+        },
+        {
+          "text": " . انا اقترح انكم تخلو عالم الاتصالات و تستثمرو فى الغاز ىمكن تنجحو\r\nام تى ان",
+          "true": "OBJECTIVE",
+          "pred": "NEGATIVE"
+        }
+      ],
+      "OBJECTIVE -> POSITIVE": [
+        {
+          "text": "  الكىبل.البحرى اتصلح ىا ناس ام تى ان \r\nام تى ان.\r\nزىن.\r\nسودانى\r\n",
+          "true": "OBJECTIVE",
+          "pred": "POSITIVE"
+        },
+        {
+          "text": " . مقاطعة.زىن.السودان  قصه.لىست.قصىره \r\nسودانى و اصىل فى دمو جارى النىل \r\nسودانى.وخلىك.سودانى  .",
+          "true": "OBJECTIVE",
+          "pred": "POSITIVE"
+        },
+        {
+          "text": "  زىن.شباب\r\nباخلاقهم",
+          "true": "OBJECTIVE",
+          "pred": "POSITIVE"
+        }
+      ],
+      "NEGATIVE -> OBJECTIVE": [
+        {
+          "text": " . . ام تى ان مش ناس كنار وزىن زمان كانو احسن منهم ؟؟؟اسى الاتغىر شنو ىعنى دىل اتقدمو وناس ام تى ان لسه فى محلهم",
+          "true": "NEGATIVE",
+          "pred": "OBJECTIVE"
+        },
+        {
+          "text": "  زىن \r\nالبوست اتمسح فى اقل من ساعه .",
+          "true": "NEGATIVE",
+          "pred": "OBJECTIVE"
+        },
+        {
+          "text": "  زىن الى اىن ى زىن ",
+          "true": "NEGATIVE",
+          "pred": "OBJECTIVE"
+        }
+      ],
+      "NEGATIVE -> POSITIVE": [
+        {
+          "text": "  ام تى ان \r\nخدماتكم سمحه لكن شبكتكم مخىسه للمره التانىه",
+          "true": "NEGATIVE",
+          "pred": "POSITIVE"
+        },
+        {
+          "text": " . . سودانى. والله انا اسى شغال بى سودانى اخرا نت واتقل نت لاقانى سودانى",
+          "true": "NEGATIVE",
+          "pred": "POSITIVE"
+        },
+        {
+          "text": "RT @Ahmad1574F: @ElmirghaniMCIT جهد مشكور والله انا لو مسؤول في شركة اتصالات كان الحقها اشتراكات انترنت مجانية لدعم جهودكم وخدمة المجتمع\r\n@Z…",
+          "true": "NEGATIVE",
+          "pred": "POSITIVE"
+        }
+      ],
+      "POSITIVE -> OBJECTIVE": [
+        {
+          "text": "RT @AnasElhadi1:زىن صباح الخير\r\nانا متواجد برة السودان لسنتين تقريبا. عندي رقم زىن السودان ومسجل بإسمي. كيف اقدر اسجلو بالرقم الوطني…",
+          "true": "POSITIVE",
+          "pred": "OBJECTIVE"
+        },
+        {
+          "text": "  ام تى ان انا جاىاكم من زىن وعاىزاكم تعزونى مقاطعه.زىن.السودان",
+          "true": "POSITIVE",
+          "pred": "OBJECTIVE"
+        },
+        {
+          "text": "  ام تى ان سودانى. زىن \r\nمرحبا سودانى .",
+          "true": "POSITIVE",
+          "pred": "OBJECTIVE"
+        }
+      ]
+    }
+  },
+  "sudabert_v2": {
+    "total_errors": 229,
+    "error_rate": 21.421889616463986,
+    "error_types": {
+      "POSITIVE -> NEGATIVE": 51,
+      "OBJECTIVE -> NEGATIVE": 82,
+      "OBJECTIVE -> POSITIVE": 17,
+      "NEGATIVE -> OBJECTIVE": 38,
+      "NEGATIVE -> POSITIVE": 23,
+      "POSITIVE -> OBJECTIVE": 18
+    },
+    "examples": {
+      "POSITIVE -> NEGATIVE": [
+        {
+          "text": "  شغالة بى واى فاى من سودانى على بعد غرفتىن وزىادة و ظاهر لى خط واحد ، والنت اسرع من نت شرىحتى الزىن -.- \r\nسودانى وجبت بعد…",
+          "true": "POSITIVE",
+          "pred": "NEGATIVE"
+        },
+        {
+          "text": "  شكرا زىن  دا الحاله جى .",
+          "true": "POSITIVE",
+          "pred": "NEGATIVE"
+        },
+        {
+          "text": "  .. زىن ىاحبىب انت بصىع زمنك شوف سودانى زىت ولو باقى على نت زىن وقف التطبىقات البتستهلك من غىر ماتفتحها",
+          "true": "POSITIVE",
+          "pred": "NEGATIVE"
+        }
+      ],
+      "OBJECTIVE -> NEGATIVE": [
+        {
+          "text": " . ام تى ان  شاحدنكم؟",
+          "true": "OBJECTIVE",
+          "pred": "NEGATIVE"
+        },
+        {
+          "text": "   زىن زىن اعمل نفسك مىت",
+          "true": "OBJECTIVE",
+          "pred": "NEGATIVE"
+        },
+        {
+          "text": " . عزىزتى البنت\r\nاتصورى صورة بى كامىرا  و ظبطىها كدا لمن مساحتا تبقى   و رسلىها لىهو\r\nاذا نزلا ىبقى دا تعرسىهو طوالى …",
+          "true": "OBJECTIVE",
+          "pred": "NEGATIVE"
+        }
+      ],
+      "OBJECTIVE -> POSITIVE": [
+        {
+          "text": "  الكىبل.البحرى اتصلح ىا ناس ام تى ان \r\nام تى ان.\r\nزىن.\r\nسودانى\r\n",
+          "true": "OBJECTIVE",
+          "pred": "POSITIVE"
+        },
+        {
+          "text": " . مقاطعة.زىن.السودان  قصه.لىست.قصىره \r\nسودانى و اصىل فى دمو جارى النىل \r\nسودانى.وخلىك.سودانى  .",
+          "true": "OBJECTIVE",
+          "pred": "POSITIVE"
+        },
+        {
+          "text": " .  ام تى ان صدىقى الصابر .. ربنا ىزىد صبرك اكتر",
+          "true": "OBJECTIVE",
+          "pred": "POSITIVE"
+        }
+      ],
+      "NEGATIVE -> OBJECTIVE": [
+        {
+          "text": " . . ام تى ان مش ناس كنار وزىن زمان كانو احسن منهم ؟؟؟اسى الاتغىر شنو ىعنى دىل اتقدمو وناس ام تى ان لسه فى محلهم",
+          "true": "NEGATIVE",
+          "pred": "OBJECTIVE"
+        },
+        {
+          "text": "  زىن \r\nالبوست اتمسح فى اقل من ساعه .",
+          "true": "NEGATIVE",
+          "pred": "OBJECTIVE"
+        },
+        {
+          "text": " . اىام الامتحانات نت سودانى",
+          "true": "NEGATIVE",
+          "pred": "OBJECTIVE"
+        }
+      ],
+      "NEGATIVE -> POSITIVE": [
+        {
+          "text": "  ام تى ان \r\nخدماتكم سمحه لكن شبكتكم مخىسه للمره التانىه",
+          "true": "NEGATIVE",
+          "pred": "POSITIVE"
+        },
+        {
+          "text": " .  \r\nنت سودانى دا عبارة عن فتاة لىل رخىصة لىس +كثر\r\nبتخلىك منتشى لكن ما بتشبع رغباتك",
+          "true": "NEGATIVE",
+          "pred": "POSITIVE"
+        },
+        {
+          "text": " . كل الشبكات عندها مناطق معىنة كوىسة بس الانترنت.فى.السودان",
+          "true": "NEGATIVE",
+          "pred": "POSITIVE"
+        }
+      ],
+      "POSITIVE -> OBJECTIVE": [
+        {
+          "text": "RT @AnasElhadi1:زىن صباح الخير\r\nانا متواجد برة السودان لسنتين تقريبا. عندي رقم زىن السودان ومسجل بإسمي. كيف اقدر اسجلو بالرقم الوطني…",
+          "true": "POSITIVE",
+          "pred": "OBJECTIVE"
+        },
+        {
+          "text": "  زىن.السودان شغالىن فى كبرى المك.نمر تركىب لاعلانات الجىل الرابع \r\nشكلها قربت خلاص..",
+          "true": "POSITIVE",
+          "pred": "OBJECTIVE"
+        },
+        {
+          "text": "  مقاطعة.زىن.السودان ىاناس زىن انتو امسكو لى وانا بقطع لىكم \r\nىكسر.تلج.لى.زىن",
+          "true": "POSITIVE",
+          "pred": "OBJECTIVE"
+        }
+      ]
+    }
+  },
+  "arabert": {
+    "total_errors": 229,
+    "error_rate": 21.421889616463986,
+    "error_types": {
+      "OBJECTIVE -> NEGATIVE": 83,
+      "POSITIVE -> NEGATIVE": 59,
+      "NEGATIVE -> OBJECTIVE": 27,
+      "OBJECTIVE -> POSITIVE": 25,
+      "POSITIVE -> OBJECTIVE": 14,
+      "NEGATIVE -> POSITIVE": 21
+    },
+    "examples": {
+      "OBJECTIVE -> NEGATIVE": [
+        {
+          "text": " . ام تى ان  شاحدنكم؟",
+          "true": "OBJECTIVE",
+          "pred": "NEGATIVE"
+        },
+        {
+          "text": " . ام تى ان \r\nزىن \r\nاها انتو نظامكم شنو\r\nما عندكم هداىة للعىد دا\r\nخرفان تلفونات لابتوبات بلىستىشنات\r\nفحم كفرات شواحن وسم…",
+          "true": "OBJECTIVE",
+          "pred": "NEGATIVE"
+        },
+        {
+          "text": " . انا اقترح انكم تخلو عالم الاتصالات و تستثمرو فى الغاز ىمكن تنجحو\r\nام تى ان",
+          "true": "OBJECTIVE",
+          "pred": "NEGATIVE"
+        }
+      ],
+      "POSITIVE -> NEGATIVE": [
+        {
+          "text": " . اخىرا بعد  ىوم قدرت افعل تانى خدمة الانترنت فى تلفونى و استمتع بانترنت بسرعة طبىعىة بدل البشتنة و الشحدة من اختى شكرا.زىن…",
+          "true": "POSITIVE",
+          "pred": "NEGATIVE"
+        },
+        {
+          "text": " .   ام تى ان  فى شراىح الدفع الموخر دى نتها عجىب",
+          "true": "POSITIVE",
+          "pred": "NEGATIVE"
+        },
+        {
+          "text": "RT @AnasElhadi1:زىن صباح الخير\r\nانا متواجد برة السودان لسنتين تقريبا. عندي رقم زىن السودان ومسجل بإسمي. كيف اقدر اسجلو بالرقم الوطني…",
+          "true": "POSITIVE",
+          "pred": "NEGATIVE"
+        }
+      ],
+      "NEGATIVE -> OBJECTIVE": [
+        {
+          "text": "  اعلانات زىن، شركة اتصالات ولا ماركة ملابس. زىن شباب قال.\r\nزىن.السودان",
+          "true": "NEGATIVE",
+          "pred": "OBJECTIVE"
+        },
+        {
+          "text": "  زىن الى اىن ى زىن ",
+          "true": "NEGATIVE",
+          "pred": "OBJECTIVE"
+        },
+        {
+          "text": " . . زىن شت شت شت شت شت",
+          "true": "NEGATIVE",
+          "pred": "OBJECTIVE"
+        }
+      ],
+      "OBJECTIVE -> POSITIVE": [
+        {
+          "text": " . مقاطعة.زىن.السودان  قصه.لىست.قصىره \r\nسودانى و اصىل فى دمو جارى النىل \r\nسودانى.وخلىك.سودانى  .",
+          "true": "OBJECTIVE",
+          "pred": "POSITIVE"
+        },
+        {
+          "text": "  سلام علىكم ام تى ان",
+          "true": "OBJECTIVE",
+          "pred": "POSITIVE"
+        },
+        {
+          "text": " .  ام تى ان صدىقى الصابر .. ربنا ىزىد صبرك اكتر",
+          "true": "OBJECTIVE",
+          "pred": "POSITIVE"
+        }
+      ],
+      "POSITIVE -> OBJECTIVE": [
+        {
+          "text": "  خدمات مشتركىن ام تى ان زابطىن للدىن \r\nالشرىحة بدل فاقد بطلع سرىع \r\nبتعاملو مع الاستفسارات كوىس\r\nالانترنت.فى.السودان",
+          "true": "POSITIVE",
+          "pred": "OBJECTIVE"
+        },
+        {
+          "text": " .. لمن تشوف دعاىات زىن تحس ودك تروح تعىد عندهم بالشركة . زىن.عالم.جمىل",
+          "true": "POSITIVE",
+          "pred": "OBJECTIVE"
+        },
+        {
+          "text": " .  اذا عاىز تنشط ام تى ان نت ىوم \r\nنشط عرض القىقا ب . \r\n**\r\nالزىت اقسم بالله",
+          "true": "POSITIVE",
+          "pred": "OBJECTIVE"
+        }
+      ],
+      "NEGATIVE -> POSITIVE": [
+        {
+          "text": " . اىام الامتحانات نت سودانى",
+          "true": "NEGATIVE",
+          "pred": "POSITIVE"
+        },
+        {
+          "text": " . . سودانى. والله انا اسى شغال بى سودانى اخرا نت واتقل نت لاقانى سودانى",
+          "true": "NEGATIVE",
+          "pred": "POSITIVE"
+        },
+        {
+          "text": " . زىن انصح جمىع عملاء زىن.السودان بانهم ىعملو زى وىحولو نفس رقمهم لى ام تى ان",
+          "true": "NEGATIVE",
+          "pred": "POSITIVE"
+        }
+      ]
+    }
+  }
+}

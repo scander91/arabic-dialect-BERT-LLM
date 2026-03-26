@@ -1,0 +1,52 @@
+{
+  "model_name": "arabert",
+  "train_dataset": "NADI",
+  "test_dataset": "QADI",
+  "eval_time_seconds": 35.344277,
+  "test_samples": 5236,
+  "metrics": {
+    "accuracy": 0.9048892284186402,
+    "f1_macro": 0.904839245559772,
+    "f1_ARA": 0.9070201643017177,
+    "f1_SD": 0.9026583268178264,
+    "precision_macro": 0.905741686117338,
+    "recall_macro": 0.9048892284186403,
+    "confusion_matrix": [
+      [
+        2429,
+        189
+      ],
+      [
+        309,
+        2309
+      ]
+    ],
+    "classification_report": {
+      "ARA": {
+        "precision": 0.8871439006574142,
+        "recall": 0.9278074866310161,
+        "f1-score": 0.9070201643017177,
+        "support": 2618.0
+      },
+      "SD": {
+        "precision": 0.9243394715772618,
+        "recall": 0.8819709702062644,
+        "f1-score": 0.9026583268178264,
+        "support": 2618.0
+      },
+      "accuracy": 0.9048892284186402,
+      "macro avg": {
+        "precision": 0.905741686117338,
+        "recall": 0.9048892284186403,
+        "f1-score": 0.904839245559772,
+        "support": 5236.0
+      },
+      "weighted avg": {
+        "precision": 0.9057416861173381,
+        "recall": 0.9048892284186402,
+        "f1-score": 0.9048392455597721,
+        "support": 5236.0
+      }
+    }
+  }
+}

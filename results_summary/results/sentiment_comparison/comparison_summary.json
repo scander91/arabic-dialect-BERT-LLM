@@ -1,0 +1,33 @@
+{
+  "paper_results": {
+    "Arabic-BERT": {
+      "accuracy": 0.754,
+      "macro_f1": 0.577
+    },
+    "SudaBERT": {
+      "accuracy": 0.762,
+      "macro_f1": 0.606
+    }
+  },
+  "our_results": {
+    "sudabert": {
+      "accuracy": 0.784845650140318,
+      "macro_f1": 0.6410359400261642
+    },
+    "sudabert_v2": {
+      "accuracy": 0.7857811038353602,
+      "macro_f1": 0.6378722015285058
+    },
+    "arabert": {
+      "accuracy": 0.7857811038353602,
+      "macro_f1": 0.616701888609195
+    }
+  },
+  "config": {
+    "epochs": 3,
+    "learning_rate": 2e-05,
+    "batch_size": 16,
+    "max_length": 128
+  },
+  "timestamp": "2026-01-18T16:15:20.286911"
+}

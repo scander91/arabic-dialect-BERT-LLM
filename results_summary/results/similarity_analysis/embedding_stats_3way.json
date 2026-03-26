@@ -1,0 +1,7 @@
+{
+  "centroid_similarities": {
+    "sentiment_vs_old": 0.7784743309020996,
+    "sentiment_vs_new": 0.6843002438545227,
+    "old_vs_new": 0.7561796307563782
+  }
+}

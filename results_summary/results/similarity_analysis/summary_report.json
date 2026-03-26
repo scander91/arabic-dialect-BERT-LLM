@@ -1,0 +1,195 @@
+{
+  "analysis_date": "2026-01-18",
+  "datasets": {
+    "sentiment": {
+      "name": "Sudanese Sentiment Dataset",
+      "period": "2013-2015",
+      "domain": "Telecom customer reviews",
+      "samples": 5345
+    },
+    "new_corpus": {
+      "name": "Telegram Corpus",
+      "period": "2023-2025",
+      "domain": "War-period social media",
+      "samples": 5345
+    }
+  },
+  "vocabulary_analysis": {
+    "sentiment_vocab_size": 13189,
+    "new_corpus_vocab_size": 20494,
+    "intersection_size": 2983,
+    "union_size": 30700,
+    "jaccard_similarity": 0.09716612377850163,
+    "sentiment_coverage": 0.2261733262567291,
+    "new_corpus_coverage": 0.14555479652581244
+  },
+  "embedding_analysis": {
+    "sudabert": {
+      "centroid_similarity": 0.6894702911376953,
+      "avg_pairwise_similarity": 0.3465910851955414,
+      "sentiment_cohesion": 0.5863374471664429,
+      "new_corpus_cohesion": 0.3893566131591797
+    },
+    "sentence_transformers": {
+      "centroid_similarity": 0.9049537181854248,
+      "avg_pairwise_similarity": 0.4114329516887665,
+      "sentiment_cohesion": 0.4994802474975586,
+      "new_corpus_cohesion": 0.41346073150634766
+    }
+  },
+  "topic_analysis": {
+    "n_topics": 10,
+    "topic_words": {
+      "Topic 0": [
+        "قناة",
+        "الله",
+        "ال",
+        "التلغرام",
+        "قريب",
+        "نصر",
+        "الرابط",
+        "زىن",
+        "الشعب",
+        "قىقا"
+      ],
+      "Topic 1": [
+        "الله",
+        "م",
+        "من",
+        "اكبر",
+        "ب",
+        "ى",
+        "ح",
+        "محمد",
+        "كىف",
+        "العمل"
+      ],
+      "Topic 2": [
+        "على",
+        "لا",
+        "ما",
+        "يا",
+        "من",
+        "ولا",
+        "و",
+        "دي",
+        "لي",
+        "بي"
+      ],
+      "Topic 3": [
+        "سودانى",
+        "فى",
+        "نت",
+        "زىن",
+        "الانترنت",
+        "السودان",
+        "من",
+        "و",
+        "الخرطوم",
+        "اللهم"
+      ],
+      "Topic 4": [
+        "عاجل",
+        "السريع",
+        "الجيش",
+        "تلغرام",
+        "تابعنا",
+        "الجنجويد",
+        "نيوز",
+        "السوداني",
+        "الاخبار",
+        "المسلحة"
+      ],
+      "Topic 5": [
+        "زىن",
+        "ما",
+        "و",
+        "فى",
+        "كل",
+        "السودان",
+        "عن",
+        "دى",
+        "من",
+        "الى"
+      ],
+      "Topic 6": [
+        "ان",
+        "ام",
+        "تى",
+        "زىن",
+        "و",
+        "سودانى",
+        "ىا",
+        "فى",
+        "دى",
+        "ما"
+      ],
+      "Topic 7": [
+        "؟",
+        "واحد",
+        "قبل",
+        "بس",
+        "اخر",
+        "النت",
+        "عشان",
+        "شكرا",
+        "كدا",
+        "خدمة"
+      ],
+      "Topic 8": [
+        "في",
+        "من",
+        "علي",
+        "،",
+        "السودان",
+        "الا",
+        "و",
+        "اي",
+        "شبكتكم",
+        "جدا"
+      ],
+      "Topic 9": [
+        "من",
+        "اليوم",
+        "السودان",
+        "الان",
+        "تم",
+        "الرابط",
+        "قال",
+        "ل",
+        "كيف",
+        "لك"
+      ]
+    },
+    "sentiment_distribution": [
+      0.0475611983206154,
+      0.04440212884028152,
+      0.06933602000769508,
+      0.13931099545373918,
+      0.026154963262267725,
+      0.31158531515527516,
+      0.19543979445607182,
+      0.07195444643206318,
+      0.050685524170022325,
+      0.043569613901967987
+    ],
+    "new_corpus_distribution": [
+      0.0778598476973476,
+      0.08161860341719751,
+      0.12305531237133471,
+      0.07445456430038189,
+      0.17481185390106047,
+      0.09973654046637768,
+      0.06042680681885619,
+      0.07946867224958697,
+      0.1358615748109965,
+      0.09270622396688938
+    ],
+    "jensen_shannon_divergence": 0.3260786369896738
+  },
+  "conclusions": [
+    "LOW vocabulary overlap (9.7%) confirms domain mismatch",
+    "LOW embedding similarity in SudaBERT space (0.69) - datasets occupy different regions",
+    "HIGH topic divergence (JS=0.33) - different content themes"
+  ]
+}

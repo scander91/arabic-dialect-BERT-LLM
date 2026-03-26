@@ -1,0 +1,16 @@
+{
+  "model_name": "sudabert_v2",
+  "model_path": "models/sudabert_v2/sudabert_v2",
+  "accuracy": 0.7857811038353602,
+  "macro_f1": 0.6378722015285058,
+  "train_samples": 4276,
+  "test_samples": 1069,
+  "config": {
+    "epochs": 3,
+    "learning_rate": 2e-05,
+    "batch_size": 16,
+    "max_length": 128
+  },
+  "classification_report": "              precision    recall  f1-score   support\n\n    NEGATIVE       0.84      0.92      0.88       751\n    POSITIVE       0.72      0.59      0.65       170\n   OBJECTIVE       0.47      0.33      0.39       148\n\n    accuracy                           0.79      1069\n   macro avg       0.67      0.61      0.64      1069\nweighted avg       0.77      0.79      0.77      1069\n",
+  "timestamp": "2026-01-18T16:14:05.355171"
+}

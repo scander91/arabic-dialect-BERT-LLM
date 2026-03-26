@@ -1,0 +1,24 @@
+{
+  "model_name": "marbert",
+  "train_dataset": "QADI",
+  "test_dataset": "NADI",
+  "eval_time_seconds": 0.947363,
+  "test_samples": 320,
+  "metrics": {
+    "accuracy": 0.753125,
+    "f1_macro": 0.741087065619271,
+    "f1_ARA": 0.6852589641434262,
+    "f1_SD": 0.7969151670951157,
+    "confusion_matrix": [
+      [
+        86,
+        74
+      ],
+      [
+        5,
+        155
+      ]
+    ]
+  },
+  "timestamp": "2026-02-18T10:29:06.518792"
+}

@@ -1,0 +1,14 @@
+{
+  "total_experiments": 1,
+  "completed_at": "2026-01-18T16:49:04.501931",
+  "results": [
+    {
+      "experiment": "camelbert_QADI-Original_none",
+      "test_accuracy": 0.6391664287753355,
+      "test_macro_f1": 0.6207659190076825,
+      "test_weighted_f1": 0.6161075787236787,
+      "sudan_f1": 0.7891566265060241,
+      "train_time": 9899.307980298996
+    }
+  ]
+}

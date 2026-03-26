@@ -1,0 +1,54 @@
+{
+  "model_name": "acegpt-7b",
+  "model_path": "FreedomIntelligence/AceGPT-7B-chat",
+  "method": "zero-shot",
+  "num_examples": 0,
+  "eval_time_seconds": 567.766186,
+  "eval_time_minutes": 9.462769766666666,
+  "test_samples": 5236,
+  "parse_failures": 7,
+  "parse_rate": 99.8663101604278,
+  "metrics": {
+    "accuracy": 0.5112681436210847,
+    "f1_macro": 0.36286519137191225,
+    "f1_ARA": 0.6703593971402808,
+    "f1_SD": 0.05537098560354374
+  },
+  "classification_report": {
+    "ARA": {
+      "precision": 0.5057337220602527,
+      "recall": 0.9938884644766998,
+      "f1-score": 0.6703593971402808,
+      "support": 2618.0
+    },
+    "SD": {
+      "precision": 0.8241758241758241,
+      "recall": 0.028647822765469823,
+      "f1-score": 0.05537098560354374,
+      "support": 2618.0
+    },
+    "accuracy": 0.5112681436210847,
+    "macro avg": {
+      "precision": 0.6649547731180384,
+      "recall": 0.5112681436210847,
+      "f1-score": 0.36286519137191225,
+      "support": 5236.0
+    },
+    "weighted avg": {
+      "precision": 0.6649547731180385,
+      "recall": 0.5112681436210847,
+      "f1-score": 0.3628651913719123,
+      "support": 5236.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      2602,
+      16
+    ],
+    [
+      2543,
+      75
+    ]
+  ]
+}
