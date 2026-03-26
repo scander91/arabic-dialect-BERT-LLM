@@ -175,3 +175,28 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - **Author**: [Your Name]
 - **Email**: [your.email@example.com]
 - **Institution**: [Your Institution]
+
+---
+
+## 📥 Dataset Availability
+
+The Sudanese Arabic dialect dataset used in this study was constructed by the authors and is publicly available.
+
+**📁 [Download Dataset from Google Drive](https://drive.google.com/file/d/1MgAsn284J4V1uF6v3L9DtkS_nLFnrNyR/view?usp=drive_link)**
+
+### Contents:
+| Dataset | Size | Description |
+|---------|------|-------------|
+| `Sudanese_txt_cleaned_all/` | 6.3M lines | Sudanese Arabic from Twitter & Telegram (2015-2020) |
+| `Sudanese_new_only/` | 460K lines | Sudanese Arabic from Telegram (2023-2025, war period) |
+| `splits/` | - | Preprocessed train/val/test splits for all experiments |
+
+### After downloading, extract with:
+```bash
+tar -xzvf sudanese_dialect_datasets.tar.gz
+```
+
+### For dataset inquiries:
+Please contact the corresponding author via email.
+
+---
